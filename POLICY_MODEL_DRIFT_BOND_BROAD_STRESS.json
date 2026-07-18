@@ -1,0 +1,42 @@
+{
+  "market": {
+    "allocation": "proportional bids under a hard total-credit cap",
+    "market_pool": "market_protected_semilattice_transfer",
+    "pool_cap": 0.062383246250395076,
+    "protected_direct_bonus_floor": 0.06931471805599453
+  },
+  "protected_objectives": [
+    "group",
+    "quasigroup",
+    "semilattice"
+  ],
+  "protocol": "forced broad-candidate deployment for delayed-credit clawback stress test",
+  "transfer_rules": [
+    {
+      "candidate_id": "credit_candidate_4f222e9a2973a52aa689",
+      "claim_boundary": "validation-only transfer bid from globally certified source gate",
+      "market_cap": 0.062383246250395076,
+      "market_pool": "market_protected_semilattice_transfer",
+      "objective_bonuses": {
+        "semilattice": 0.014033361919581802
+      },
+      "policy_id": "transfer_credit_2_4f222e9a2973a52aa689",
+      "premises": [
+        "surjective",
+        "has_short_two_state_meet_bridge"
+      ],
+      "source_rule_ids": [
+        "curr_0924e1ea1541fb1f80bd",
+        "curr_3cc0356555087701db36",
+        "curr_5eeb8fc75d79d2893cd1",
+        "curr_8e42bcfa2508115496e2",
+        "curr_9df3168f7c42f03502f5",
+        "curr_eb1eab8b757884c4fc83"
+      ],
+      "validation_positive_operations": 8,
+      "validation_posterior_lift": 1.0761427837699025,
+      "validation_support": 235
+    }
+  ],
+  "version": "3.2.3"
+}

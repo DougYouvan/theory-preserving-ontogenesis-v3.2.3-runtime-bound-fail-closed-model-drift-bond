@@ -1,0 +1,41 @@
+{
+  "audit_passed": true,
+  "candidate_balances": {
+    "credit_candidate_4f222e9a2973a52aa689": 0.0,
+    "credit_candidate_56aa457b2f2738e43d7c": 0.23
+  },
+  "candidate_count": 2,
+  "candidate_statuses": {
+    "credit_candidate_4f222e9a2973a52aa689": "probation",
+    "credit_candidate_56aa457b2f2738e43d7c": "vested"
+  },
+  "claim_boundary": "Online shadow evidence funds next-episode policy credit; prior exhaustive settlement is used only for retrospective validation of this development checkpoint.",
+  "counterfactual_event_overhead": 97,
+  "counterfactual_only_operation_count": 3,
+  "funded_candidate_ids": [
+    "credit_candidate_56aa457b2f2738e43d7c"
+  ],
+  "live_no_transfer_result": {
+    "event_count": 26690.0,
+    "group_events": 10.0,
+    "mean_roc_auc": 0.8748847544624725,
+    "meet_bridge_events": 3364.0,
+    "new_derived_isomorphism_type_events": 17814.0,
+    "new_property_signature_events": 10512.0,
+    "novel_function_events": 18692.0,
+    "quasigroup_events": 72.0,
+    "semilattice_events": 231.0,
+    "two_state_retraction_events": 1068.0,
+    "unique_useful_result_types": 1786.0,
+    "unique_verified_result_types": 2251.0,
+    "useful_structure_events": 18839.0
+  },
+  "online_vesting_threshold": 0.06931471805599453,
+  "protocol": "one live no-transfer curriculum with exact per-cycle shadow portfolios and next-episode vesting",
+  "schema_version": 1,
+  "shadow_evaluated_operation_count": 643,
+  "version": "3.1.0-dev",
+  "withheld_candidate_ids": [
+    "credit_candidate_4f222e9a2973a52aa689"
+  ]
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theory-preserving-ontogenesis-curriculum"
+version = "3.2.3"
+description = "Runtime-bound exact reproduction and cross-runtime verification for model-drift bonds over the complete three-state operation atlas"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE-CODE-MIT.txt"]
+authors = [{name = "Douglas C. Youvan"}]
+keywords = [
+  "theory-preserving ontogenesis",
+  "finite universal algebra",
+  "term search",
+  "self-training mathematical AI",
+  "verifier-grounded machine learning",
+  "functional completeness",
+  "moduli atlas",
+  "theorem memory",
+  "counterexample generation",
+  "retractions",
+  "semilattices",
+  "groups",
+  "quasigroups",
+  "learned search policy",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+# This wheel is an importable research library. Data-dependent release commands
+# are intentionally run from the complete source archive, not installed entry points.
+
+[tool.setuptools]
+py-modules = ["ontogenesis", "completion", "atlas", "theory_memory", "learned_guide", "term_search", "curriculum", "causal_curriculum", "counterfactual_memory", "pareto_theorem_value", "sparse_theorem_transfer", "theorem_credit_market", "online_theorem_credit", "model_drift_bond", "legacy_reports", "reproduce"]

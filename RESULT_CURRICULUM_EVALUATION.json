@@ -1,0 +1,1100 @@
+{
+  "active_curriculum": {
+    "mean_roc_auc": 0.8608439288984799,
+    "target_metrics": {
+      "group": {
+        "average_precision": 0.002826635397789859,
+        "eligible_operation_arity_groups": 1,
+        "hit_rate_at_1": 0.0,
+        "hit_rate_at_5": 0.0,
+        "mean_reciprocal_rank": 0.16666666666666666,
+        "positive_count": 2,
+        "roc_auc": 0.9675974403723094,
+        "row_count": 17192
+      },
+      "meet_bridge": {
+        "average_precision": 0.32356327339434593,
+        "eligible_operation_arity_groups": 273,
+        "hit_rate_at_1": 0.30036630036630035,
+        "hit_rate_at_5": 0.5274725274725275,
+        "mean_reciprocal_rank": 0.4157833704231919,
+        "positive_count": 2069,
+        "roc_auc": 0.7702103744941552,
+        "row_count": 17192
+      },
+      "new_derived_isomorphism_type": {
+        "average_precision": 0.9455923093385747,
+        "eligible_operation_arity_groups": 855,
+        "hit_rate_at_1": 0.935672514619883,
+        "hit_rate_at_5": 0.9906432748538012,
+        "mean_reciprocal_rank": 0.9562450133225766,
+        "positive_count": 13467,
+        "roc_auc": 0.8963866564946399,
+        "row_count": 19175
+      },
+      "new_property_signature": {
+        "average_precision": 0.6664857374009491,
+        "eligible_operation_arity_groups": 851,
+        "hit_rate_at_1": 0.836662749706228,
+        "hit_rate_at_5": 0.9494712103407755,
+        "mean_reciprocal_rank": 0.8817351665177773,
+        "positive_count": 7177,
+        "roc_auc": 0.7739237076877543,
+        "row_count": 19175
+      },
+      "novel_function": {
+        "average_precision": 0.9580472861064644,
+        "eligible_operation_arity_groups": 922,
+        "hit_rate_at_1": 0.913232104121475,
+        "hit_rate_at_5": 0.9891540130151844,
+        "mean_reciprocal_rank": 0.9447184212382873,
+        "positive_count": 14143,
+        "roc_auc": 0.9051868367695985,
+        "row_count": 19175
+      },
+      "quasigroup": {
+        "average_precision": 0.003475351399054852,
+        "eligible_operation_arity_groups": 5,
+        "hit_rate_at_1": 0.0,
+        "hit_rate_at_5": 0.0,
+        "mean_reciprocal_rank": 0.0800445632798574,
+        "positive_count": 10,
+        "roc_auc": 0.8840996391572576,
+        "row_count": 17192
+      },
+      "semilattice": {
+        "average_precision": 0.0553707357496322,
+        "eligible_operation_arity_groups": 22,
+        "hit_rate_at_1": 0.3181818181818182,
+        "hit_rate_at_5": 0.36363636363636365,
+        "mean_reciprocal_rank": 0.4038813459268005,
+        "positive_count": 46,
+        "roc_auc": 0.8659086413867603,
+        "row_count": 17192
+      },
+      "two_state_retraction": {
+        "average_precision": 0.7737984533410308,
+        "eligible_operation_arity_groups": 405,
+        "hit_rate_at_1": 0.7975308641975308,
+        "hit_rate_at_5": 1.0,
+        "mean_reciprocal_rank": 0.8946502057613168,
+        "positive_count": 797,
+        "roc_auc": 0.7966774646069472,
+        "row_count": 1983
+      },
+      "useful_structure": {
+        "average_precision": 0.9494764086198607,
+        "eligible_operation_arity_groups": 977,
+        "hit_rate_at_1": 0.9477993858751279,
+        "hit_rate_at_5": 0.9918116683725691,
+        "mean_reciprocal_rank": 0.9647148947827724,
+        "positive_count": 14064,
+        "roc_auc": 0.8876045991168973,
+        "row_count": 19175
+      }
+    }
+  },
+  "claim_boundary": {
+    "learned": "adaptive objective and term-candidate ordering within the bounded corpus",
+    "not_claimed": "new mathematics beyond the corpus, unbounded autonomous learning, or transfer to larger carriers",
+    "verified": "every revealed result and every globally certified law by exact finite semantics"
+  },
+  "cycle_reports": [
+    {
+      "candidate_rule_count": 689,
+      "cumulative_memory_rule_count": 604,
+      "cycle": 0,
+      "discoveries": {
+        "event_count": 4281,
+        "operation_count": 128,
+        "target_positive_events": {
+          "group": 4,
+          "meet_bridge": 436,
+          "new_derived_isomorphism_type": 2827,
+          "new_property_signature": 1561,
+          "novel_function": 3006,
+          "quasigroup": 36,
+          "semilattice": 53,
+          "two_state_retraction": 162,
+          "useful_structure": 2990
+        },
+        "target_positive_operations": {
+          "group": 2,
+          "meet_bridge": 53,
+          "new_derived_isomorphism_type": 117,
+          "new_property_signature": 117,
+          "novel_function": 117,
+          "quasigroup": 9,
+          "semilattice": 15,
+          "two_state_retraction": 74,
+          "useful_structure": 123
+        },
+        "unique_useful_result_types": 934,
+        "unique_verified_result_types": 1076
+      },
+      "new_memory_rule_count": 604,
+      "objective_need": {
+        "group": 27.640549922170504,
+        "meet_bridge": 0.15018410803734214,
+        "new_derived_isomorphism_type": 0.0025382509596867803,
+        "new_property_signature": 0.004892032362053097,
+        "novel_function": 0.0023812511742141757,
+        "quasigroup": 1.1974698050197066,
+        "semilattice": 1.4296177036105104,
+        "two_state_retraction": 0.034115640059434606,
+        "useful_structure": 0.0020382573263864633
+      },
+      "objectives": [
+        "group",
+        "semilattice",
+        "quasigroup"
+      ],
+      "selected_event_count": 4281,
+      "selected_operation_count": 128,
+      "utility_training_final_rmse": 0.20760651093227192,
+      "validation": {
+        "mean_roc_auc": 0.7702951054963202,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00010953169129909976,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.045454545454545456,
+            "positive_count": 2,
+            "roc_auc": 0.15947455650359094,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.2642046446453238,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.23228346456692914,
+            "hit_rate_at_5": 0.5,
+            "mean_reciprocal_rank": 0.3519599853083885,
+            "positive_count": 1631,
+            "roc_auc": 0.7568275444533478,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.935943652558546,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9197080291970803,
+            "hit_rate_at_5": 0.9768856447688564,
+            "mean_reciprocal_rank": 0.9418794038722127,
+            "positive_count": 12704,
+            "roc_auc": 0.8803397215250786,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6555758149823724,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.847001223990208,
+            "hit_rate_at_5": 0.9363525091799265,
+            "mean_reciprocal_rank": 0.8829304006767047,
+            "positive_count": 6885,
+            "roc_auc": 0.7626178785362919,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9501149125877826,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9016018306636155,
+            "hit_rate_at_5": 0.9794050343249427,
+            "mean_reciprocal_rank": 0.9371057500440666,
+            "positive_count": 13212,
+            "roc_auc": 0.8941779434272713,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.1136522481127362,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.9822150822150822,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.011239626140859094,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.125,
+            "hit_rate_at_5": 0.25,
+            "mean_reciprocal_rank": 0.2265555624930625,
+            "positive_count": 36,
+            "roc_auc": 0.8748675784106675,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.6953498071210452,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.7352941176470589,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8560606060606061,
+            "positive_count": 687,
+            "roc_auc": 0.7497433224911795,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.9376947779741609,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9416846652267818,
+            "hit_rate_at_5": 0.9794816414686826,
+            "mean_reciprocal_rank": 0.9581442080449517,
+            "positive_count": 13159,
+            "roc_auc": 0.8723923219043722,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 604
+    },
+    {
+      "candidate_rule_count": 708,
+      "cumulative_memory_rule_count": 643,
+      "cycle": 1,
+      "discoveries": {
+        "event_count": 7802,
+        "operation_count": 256,
+        "target_positive_events": {
+          "group": 6,
+          "meet_bridge": 867,
+          "new_derived_isomorphism_type": 4765,
+          "new_property_signature": 3004,
+          "novel_function": 5025,
+          "quasigroup": 48,
+          "semilattice": 99,
+          "two_state_retraction": 267,
+          "useful_structure": 5076
+        },
+        "target_positive_operations": {
+          "group": 3,
+          "meet_bridge": 86,
+          "new_derived_isomorphism_type": 232,
+          "new_property_signature": 229,
+          "novel_function": 233,
+          "quasigroup": 10,
+          "semilattice": 29,
+          "two_state_retraction": 124,
+          "useful_structure": 239
+        },
+        "unique_useful_result_types": 1078,
+        "unique_verified_result_types": 1253
+      },
+      "new_memory_rule_count": 39,
+      "objective_need": {
+        "group": 25.786670606194605,
+        "meet_bridge": 0.10001856706860651,
+        "new_derived_isomorphism_type": 0.001964085980723522,
+        "new_property_signature": 0.003432861011668537,
+        "novel_function": 0.0018621825376218125,
+        "quasigroup": 1.2183056707916091,
+        "semilattice": 1.0391909975037932,
+        "two_state_retraction": 0.027640014654874482,
+        "useful_structure": 0.0015818821804303533
+      },
+      "objectives": [
+        "group",
+        "quasigroup",
+        "semilattice"
+      ],
+      "selected_event_count": 7802,
+      "selected_operation_count": 256,
+      "utility_training_final_rmse": 0.20871550450146942,
+      "validation": {
+        "mean_roc_auc": 0.7758411453840209,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00011617400299467031,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.05263157894736842,
+            "positive_count": 2,
+            "roc_auc": 0.20753790436437297,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.2951638234899391,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.2283464566929134,
+            "hit_rate_at_5": 0.531496062992126,
+            "mean_reciprocal_rank": 0.354179063659786,
+            "positive_count": 1631,
+            "roc_auc": 0.7761636812538006,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.9384579769409664,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9209245742092458,
+            "hit_rate_at_5": 0.9781021897810219,
+            "mean_reciprocal_rank": 0.9446637523736071,
+            "positive_count": 12704,
+            "roc_auc": 0.8854442645900528,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6451226711211518,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.8078335373317014,
+            "hit_rate_at_5": 0.8984088127294981,
+            "mean_reciprocal_rank": 0.8491078285433357,
+            "positive_count": 6885,
+            "roc_auc": 0.7552952798501593,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9509908338953103,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9004576659038902,
+            "hit_rate_at_5": 0.9782608695652174,
+            "mean_reciprocal_rank": 0.9361439301227638,
+            "positive_count": 13212,
+            "roc_auc": 0.8961114322149745,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.035500178696232475,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.9509072009072009,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.01216511289955776,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.125,
+            "hit_rate_at_5": 0.25,
+            "mean_reciprocal_rank": 0.2214601370851371,
+            "positive_count": 36,
+            "roc_auc": 0.8742866320832735,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.7287022730276009,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.7112299465240641,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8440285204991088,
+            "positive_count": 687,
+            "roc_auc": 0.7588734942284999,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.9413142564945477,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9341252699784017,
+            "hit_rate_at_5": 0.9794816414686826,
+            "mean_reciprocal_rank": 0.9535561226030994,
+            "positive_count": 13159,
+            "roc_auc": 0.877950418963854,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 636
+    },
+    {
+      "candidate_rule_count": 768,
+      "cumulative_memory_rule_count": 652,
+      "cycle": 2,
+      "discoveries": {
+        "event_count": 12180,
+        "operation_count": 384,
+        "target_positive_events": {
+          "group": 6,
+          "meet_bridge": 1184,
+          "new_derived_isomorphism_type": 7577,
+          "new_property_signature": 4810,
+          "novel_function": 7944,
+          "quasigroup": 52,
+          "semilattice": 121,
+          "two_state_retraction": 406,
+          "useful_structure": 7951
+        },
+        "target_positive_operations": {
+          "group": 3,
+          "meet_bridge": 124,
+          "new_derived_isomorphism_type": 360,
+          "new_property_signature": 356,
+          "novel_function": 361,
+          "quasigroup": 12,
+          "semilattice": 36,
+          "two_state_retraction": 196,
+          "useful_structure": 367
+        },
+        "unique_useful_result_types": 1200,
+        "unique_verified_result_types": 1447
+      },
+      "new_memory_rule_count": 9,
+      "objective_need": {
+        "group": 32.173636057226375,
+        "meet_bridge": 0.09139446298593297,
+        "new_derived_isomorphism_type": 0.0015332886347241058,
+        "new_property_signature": 0.0026669502065021023,
+        "novel_function": 0.001457415812490285,
+        "quasigroup": 1.4042362819549925,
+        "semilattice": 0.9859628723738888,
+        "two_state_retraction": 0.022998287296587778,
+        "useful_structure": 0.0012555491803416137
+      },
+      "objectives": [
+        "group",
+        "quasigroup",
+        "semilattice"
+      ],
+      "selected_event_count": 12180,
+      "selected_operation_count": 384,
+      "utility_training_final_rmse": 0.21021076664493693,
+      "validation": {
+        "mean_roc_auc": 0.7743461344081829,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00011765013480488282,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.05263157894736842,
+            "positive_count": 2,
+            "roc_auc": 0.2174820453010865,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.2930807054287341,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.24015748031496062,
+            "hit_rate_at_5": 0.531496062992126,
+            "mean_reciprocal_rank": 0.36590861714831663,
+            "positive_count": 1631,
+            "roc_auc": 0.7740402142334849,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.9383085150726432,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9209245742092458,
+            "hit_rate_at_5": 0.9793187347931873,
+            "mean_reciprocal_rank": 0.9451635972165175,
+            "positive_count": 12704,
+            "roc_auc": 0.8854507154941427,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6483634355158197,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.8078335373317014,
+            "hit_rate_at_5": 0.8971848225214198,
+            "mean_reciprocal_rank": 0.8500088530297606,
+            "positive_count": 6885,
+            "roc_auc": 0.7562866455158544,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9507851508774906,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9107551487414187,
+            "hit_rate_at_5": 0.982837528604119,
+            "mean_reciprocal_rank": 0.9417743038038419,
+            "positive_count": 13212,
+            "roc_auc": 0.8971929325070058,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.024174858120245342,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.9238707238707239,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.011001166947746973,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.125,
+            "hit_rate_at_5": 0.375,
+            "mean_reciprocal_rank": 0.24735368797868795,
+            "positive_count": 36,
+            "roc_auc": 0.8704660556478235,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.7326337580588835,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.7593582887700535,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8729946524064169,
+            "positive_count": 687,
+            "roc_auc": 0.7654434800318676,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.9415299590533153,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9416846652267818,
+            "hit_rate_at_5": 0.980561555075594,
+            "mean_reciprocal_rank": 0.9583566616368998,
+            "positive_count": 13159,
+            "roc_auc": 0.8788823970716563,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 645
+    },
+    {
+      "candidate_rule_count": 765,
+      "cumulative_memory_rule_count": 652,
+      "cycle": 3,
+      "discoveries": {
+        "event_count": 16446,
+        "operation_count": 512,
+        "target_positive_events": {
+          "group": 6,
+          "meet_bridge": 1661,
+          "new_derived_isomorphism_type": 10258,
+          "new_property_signature": 6525,
+          "novel_function": 10725,
+          "quasigroup": 52,
+          "semilattice": 135,
+          "two_state_retraction": 576,
+          "useful_structure": 10838
+        },
+        "target_positive_operations": {
+          "group": 3,
+          "meet_bridge": 168,
+          "new_derived_isomorphism_type": 486,
+          "new_property_signature": 481,
+          "novel_function": 487,
+          "quasigroup": 12,
+          "semilattice": 42,
+          "two_state_retraction": 277,
+          "useful_structure": 495
+        },
+        "unique_useful_result_types": 1351,
+        "unique_verified_result_types": 1660
+      },
+      "new_memory_rule_count": 0,
+      "objective_need": {
+        "group": 37.41784651867659,
+        "meet_bridge": 0.07496365694620728,
+        "new_derived_isomorphism_type": 0.0013176189202051074,
+        "new_property_signature": 0.002269321743247253,
+        "novel_function": 0.0012586416273186773,
+        "quasigroup": 1.6331227711002658,
+        "semilattice": 1.0677409129414857,
+        "two_state_retraction": 0.018709101789285847,
+        "useful_structure": 0.0010703359402483071
+      },
+      "objectives": [
+        "group",
+        "quasigroup",
+        "semilattice"
+      ],
+      "selected_event_count": 16446,
+      "selected_operation_count": 512,
+      "utility_training_final_rmse": 0.20834774811632287,
+      "validation": {
+        "mean_roc_auc": 0.7756386700582544,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00011298867616627203,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.05263157894736842,
+            "positive_count": 2,
+            "roc_auc": 0.18519427904978208,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.3187868726741793,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.25196850393700787,
+            "hit_rate_at_5": 0.547244094488189,
+            "mean_reciprocal_rank": 0.37914919983007084,
+            "positive_count": 1631,
+            "roc_auc": 0.788375498385404,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.9414110874477803,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9221411192214112,
+            "hit_rate_at_5": 0.9781021897810219,
+            "mean_reciprocal_rank": 0.9435323344538679,
+            "positive_count": 12704,
+            "roc_auc": 0.8896122797345967,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6504273975948422,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.8102815177478581,
+            "hit_rate_at_5": 0.9045287637698899,
+            "mean_reciprocal_rank": 0.8514057684739049,
+            "positive_count": 6885,
+            "roc_auc": 0.7591286237781617,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9532513673937256,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9016018306636155,
+            "hit_rate_at_5": 0.9794050343249427,
+            "mean_reciprocal_rank": 0.9374184575143573,
+            "positive_count": 13212,
+            "roc_auc": 0.9010994025159353,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.02666811448072898,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.9105462105462105,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.012027972635418743,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.125,
+            "hit_rate_at_5": 0.3125,
+            "mean_reciprocal_rank": 0.24013642607392605,
+            "positive_count": 36,
+            "roc_auc": 0.883834655840561,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.7398233970437788,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.7593582887700535,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8712121212121214,
+            "positive_count": 687,
+            "roc_auc": 0.7798186185538604,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.9445471858278702,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9352051835853131,
+            "hit_rate_at_5": 0.980561555075594,
+            "mean_reciprocal_rank": 0.9546258951631528,
+            "positive_count": 13159,
+            "roc_auc": 0.8831384621197776,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 642
+    },
+    {
+      "candidate_rule_count": 794,
+      "cumulative_memory_rule_count": 683,
+      "cycle": 4,
+      "discoveries": {
+        "event_count": 21313,
+        "operation_count": 640,
+        "target_positive_events": {
+          "group": 8,
+          "meet_bridge": 2128,
+          "new_derived_isomorphism_type": 13731,
+          "new_property_signature": 8327,
+          "novel_function": 14385,
+          "quasigroup": 56,
+          "semilattice": 141,
+          "two_state_retraction": 795,
+          "useful_structure": 14484
+        },
+        "target_positive_operations": {
+          "group": 4,
+          "meet_bridge": 233,
+          "new_derived_isomorphism_type": 613,
+          "new_property_signature": 607,
+          "novel_function": 615,
+          "quasigroup": 14,
+          "semilattice": 45,
+          "two_state_retraction": 384,
+          "useful_structure": 623
+        },
+        "unique_useful_result_types": 1625,
+        "unique_verified_result_types": 2035
+      },
+      "new_memory_rule_count": 31,
+      "objective_need": {
+        "group": 23.00724523564986,
+        "meet_bridge": 0.06553904972917977,
+        "new_derived_isomorphism_type": 0.0010974853765594176,
+        "new_property_signature": 0.0019254884647072585,
+        "novel_function": 0.0010462554066404974,
+        "quasigroup": 1.4106647147154987,
+        "semilattice": 1.1641017100878372,
+        "two_state_retraction": 0.015419846547943634,
+        "useful_structure": 0.0008943197600937446
+      },
+      "objectives": [
+        "group",
+        "quasigroup",
+        "semilattice"
+      ],
+      "selected_event_count": 21313,
+      "selected_operation_count": 640,
+      "utility_training_final_rmse": 0.20263432373977186,
+      "validation": {
+        "mean_roc_auc": 0.7777823922244843,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00011355320613013091,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.05263157894736842,
+            "positive_count": 2,
+            "roc_auc": 0.18924559572770241,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.3462949599814862,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.25196850393700787,
+            "hit_rate_at_5": 0.5708661417322834,
+            "mean_reciprocal_rank": 0.38457278877265016,
+            "positive_count": 1631,
+            "roc_auc": 0.7986003391692853,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.9426142480423352,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9233576642335767,
+            "hit_rate_at_5": 0.9781021897810219,
+            "mean_reciprocal_rank": 0.9449923763282508,
+            "positive_count": 12704,
+            "roc_auc": 0.8913154330970716,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6640781575419507,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.8310893512851897,
+            "hit_rate_at_5": 0.9351285189718482,
+            "mean_reciprocal_rank": 0.8739348970323139,
+            "positive_count": 6885,
+            "roc_auc": 0.770665807535314,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9537268038119407,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9004576659038902,
+            "hit_rate_at_5": 0.9794050343249427,
+            "mean_reciprocal_rank": 0.93467166085519,
+            "positive_count": 13212,
+            "roc_auc": 0.901781998850588,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.029387529968792944,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.9104044604044604,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.010967903274561451,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.0625,
+            "hit_rate_at_5": 0.3125,
+            "mean_reciprocal_rank": 0.18599889693639693,
+            "positive_count": 36,
+            "roc_auc": 0.871289632500188,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.7377245250516268,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.7112299465240641,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8458110516934044,
+            "positive_count": 687,
+            "roc_auc": 0.7813784510695395,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.945871002772918,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9449244060475162,
+            "hit_rate_at_5": 0.980561555075594,
+            "mean_reciprocal_rank": 0.9601420912301045,
+            "positive_count": 13159,
+            "roc_auc": 0.8853598116662093,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 673
+    },
+    {
+      "candidate_rule_count": 788,
+      "cumulative_memory_rule_count": 683,
+      "cycle": 5,
+      "discoveries": {
+        "event_count": 26182,
+        "operation_count": 768,
+        "target_positive_events": {
+          "group": 8,
+          "meet_bridge": 2542,
+          "new_derived_isomorphism_type": 17313,
+          "new_property_signature": 10346,
+          "novel_function": 18134,
+          "quasigroup": 58,
+          "semilattice": 145,
+          "two_state_retraction": 973,
+          "useful_structure": 18178
+        },
+        "target_positive_operations": {
+          "group": 4,
+          "meet_bridge": 304,
+          "new_derived_isomorphism_type": 741,
+          "new_property_signature": 733,
+          "novel_function": 743,
+          "quasigroup": 15,
+          "semilattice": 47,
+          "two_state_retraction": 489,
+          "useful_structure": 751
+        },
+        "unique_useful_result_types": 1793,
+        "unique_verified_result_types": 2275
+      },
+      "new_memory_rule_count": 0,
+      "objective_need": {
+        "group": 25.502178556176545,
+        "meet_bridge": 0.06400033213932699,
+        "new_derived_isomorphism_type": 0.0009635930159410866,
+        "new_property_signature": 0.001711752858683866,
+        "novel_function": 0.0009198906561437685,
+        "quasigroup": 1.510177177080798,
+        "semilattice": 1.208388187012003,
+        "two_state_retraction": 0.013956610222382307,
+        "useful_structure": 0.000789800504674064
+      },
+      "objectives": [
+        "group",
+        "quasigroup",
+        "semilattice"
+      ],
+      "selected_event_count": 26182,
+      "selected_operation_count": 768,
+      "utility_training_final_rmse": 0.20013129992113293,
+      "validation": {
+        "mean_roc_auc": 0.7760019261384186,
+        "target_metrics": {
+          "group": {
+            "average_precision": 0.00011355320613013091,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 0.0,
+            "mean_reciprocal_rank": 0.05263157894736842,
+            "positive_count": 2,
+            "roc_auc": 0.18924559572770241,
+            "row_count": 16293
+          },
+          "meet_bridge": {
+            "average_precision": 0.34167456919407774,
+            "eligible_operation_arity_groups": 254,
+            "hit_rate_at_1": 0.2559055118110236,
+            "hit_rate_at_5": 0.49606299212598426,
+            "mean_reciprocal_rank": 0.38037848075118247,
+            "positive_count": 1631,
+            "roc_auc": 0.797714655209256,
+            "row_count": 16293
+          },
+          "new_derived_isomorphism_type": {
+            "average_precision": 0.9433885723212498,
+            "eligible_operation_arity_groups": 822,
+            "hit_rate_at_1": 0.9221411192214112,
+            "hit_rate_at_5": 0.9793187347931873,
+            "mean_reciprocal_rank": 0.9438720864930166,
+            "positive_count": 12704,
+            "roc_auc": 0.8935811913082411,
+            "row_count": 18195
+          },
+          "new_property_signature": {
+            "average_precision": 0.6699549760014107,
+            "eligible_operation_arity_groups": 817,
+            "hit_rate_at_1": 0.8310893512851897,
+            "hit_rate_at_5": 0.9388004895960832,
+            "mean_reciprocal_rank": 0.8745442450782929,
+            "positive_count": 6885,
+            "roc_auc": 0.774206456070328,
+            "row_count": 18195
+          },
+          "novel_function": {
+            "average_precision": 0.9548933389657807,
+            "eligible_operation_arity_groups": 874,
+            "hit_rate_at_1": 0.9004576659038902,
+            "hit_rate_at_5": 0.9794050343249427,
+            "mean_reciprocal_rank": 0.934862354981811,
+            "positive_count": 13212,
+            "roc_auc": 0.9027712235527526,
+            "row_count": 18195
+          },
+          "quasigroup": {
+            "average_precision": 0.02877688189435977,
+            "eligible_operation_arity_groups": 1,
+            "hit_rate_at_1": 0.0,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.2,
+            "positive_count": 13,
+            "roc_auc": 0.8862124362124362,
+            "row_count": 16293
+          },
+          "semilattice": {
+            "average_precision": 0.010439813298966398,
+            "eligible_operation_arity_groups": 16,
+            "hit_rate_at_1": 0.0625,
+            "hit_rate_at_5": 0.375,
+            "mean_reciprocal_rank": 0.20054788961038958,
+            "positive_count": 36,
+            "roc_auc": 0.8668641884179806,
+            "row_count": 16293
+          },
+          "two_state_retraction": {
+            "average_precision": 0.7405125823856082,
+            "eligible_operation_arity_groups": 374,
+            "hit_rate_at_1": 0.713903743315508,
+            "hit_rate_at_5": 1.0,
+            "mean_reciprocal_rank": 0.8484848484848486,
+            "positive_count": 687,
+            "roc_auc": 0.7874069281961891,
+            "row_count": 1902
+          },
+          "useful_structure": {
+            "average_precision": 0.9466310416244632,
+            "eligible_operation_arity_groups": 926,
+            "hit_rate_at_1": 0.9362850971922246,
+            "hit_rate_at_5": 0.980561555075594,
+            "mean_reciprocal_rank": 0.9541429426790167,
+            "positive_count": 13159,
+            "roc_auc": 0.8860146605508807,
+            "row_count": 18195
+          }
+        }
+      },
+      "validation_promoted_rule_count": 673
+    }
+  ],
+  "split_protocol": {
+    "sealed_test": 507,
+    "test_usage": "sealed until all curriculum cycles and validation-memory promotion were complete",
+    "train": 2331,
+    "validation": 492
+  },
+  "static_hash_baseline": {
+    "mean_roc_auc": 0.8542997179087294,
+    "target_metrics": {
+      "group": {
+        "average_precision": 0.0018923471792324253,
+        "eligible_operation_arity_groups": 1,
+        "hit_rate_at_1": 0.0,
+        "hit_rate_at_5": 0.0,
+        "mean_reciprocal_rank": 0.16666666666666666,
+        "positive_count": 2,
+        "roc_auc": 0.9525887143688191,
+        "row_count": 17192
+      },
+      "meet_bridge": {
+        "average_precision": 0.3547125443492665,
+        "eligible_operation_arity_groups": 273,
+        "hit_rate_at_1": 0.3882783882783883,
+        "hit_rate_at_5": 0.5787545787545788,
+        "mean_reciprocal_rank": 0.4914874571021999,
+        "positive_count": 2069,
+        "roc_auc": 0.7799032467358765,
+        "row_count": 17192
+      },
+      "new_derived_isomorphism_type": {
+        "average_precision": 0.9436890765472431,
+        "eligible_operation_arity_groups": 855,
+        "hit_rate_at_1": 0.935672514619883,
+        "hit_rate_at_5": 0.991812865497076,
+        "mean_reciprocal_rank": 0.9574391181131727,
+        "positive_count": 13467,
+        "roc_auc": 0.8930453501822228,
+        "row_count": 19175
+      },
+      "new_property_signature": {
+        "average_precision": 0.6792601503219089,
+        "eligible_operation_arity_groups": 851,
+        "hit_rate_at_1": 0.863689776733255,
+        "hit_rate_at_5": 0.9482961222091657,
+        "mean_reciprocal_rank": 0.8993259193706774,
+        "positive_count": 7177,
+        "roc_auc": 0.7825881609128901,
+        "row_count": 19175
+      },
+      "novel_function": {
+        "average_precision": 0.9569846518146831,
+        "eligible_operation_arity_groups": 922,
+        "hit_rate_at_1": 0.9229934924078091,
+        "hit_rate_at_5": 0.9859002169197397,
+        "mean_reciprocal_rank": 0.9505308300875724,
+        "positive_count": 14143,
+        "roc_auc": 0.9019007616614623,
+        "row_count": 19175
+      },
+      "quasigroup": {
+        "average_precision": 0.003401555820114429,
+        "eligible_operation_arity_groups": 5,
+        "hit_rate_at_1": 0.0,
+        "hit_rate_at_5": 0.0,
+        "mean_reciprocal_rank": 0.09589169000933706,
+        "positive_count": 10,
+        "roc_auc": 0.8443254568734723,
+        "row_count": 17192
+      },
+      "semilattice": {
+        "average_precision": 0.019507905500442634,
+        "eligible_operation_arity_groups": 22,
+        "hit_rate_at_1": 0.18181818181818182,
+        "hit_rate_at_5": 0.45454545454545453,
+        "mean_reciprocal_rank": 0.31025236840454234,
+        "positive_count": 46,
+        "roc_auc": 0.8430410946398957,
+        "row_count": 17192
+      },
+      "two_state_retraction": {
+        "average_precision": 0.7787767991476902,
+        "eligible_operation_arity_groups": 405,
+        "hit_rate_at_1": 0.8567901234567902,
+        "hit_rate_at_5": 1.0,
+        "mean_reciprocal_rank": 0.928395061728395,
+        "positive_count": 797,
+        "roc_auc": 0.8053895192977036,
+        "row_count": 1983
+      },
+      "useful_structure": {
+        "average_precision": 0.9484867073506456,
+        "eligible_operation_arity_groups": 977,
+        "hit_rate_at_1": 0.9529170931422722,
+        "hit_rate_at_5": 0.9928352098259979,
+        "mean_reciprocal_rank": 0.9691964078108566,
+        "positive_count": 14064,
+        "roc_auc": 0.8859151565062218,
+        "row_count": 19175
+      }
+    }
+  },
+  "version": "2.5.0"
+}

@@ -1,0 +1,142 @@
+{
+  "check_count": 22,
+  "checks": [
+    {
+      "detail": null,
+      "name": "local_path_breakpoint_strictly_bracketed",
+      "passed": true
+    },
+    {
+      "detail": 7.629394531138978e-07,
+      "name": "local_path_breakpoint_within_tolerance",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "lower_endpoint_is_subcritical",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "upper_endpoint_is_fully_funded",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_fraction_above_breakpoint",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": "5d91e65b119e66262965817c1e6ebeb44adb394b07c6335ccb8dc6006c716e88",
+        "grid": "5d91e65b119e66262965817c1e6ebeb44adb394b07c6335ccb8dc6006c716e88"
+      },
+      "name": "grid_no_transfer_hash_matches_actual_run",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "subcritical_transfer_path_is_distinct_from_no_transfer",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": "700858ff4c1b938e72cb3ea6f9db3b0cf85642f2cf21a8ff64c6631bc2e7e1ed",
+        "grid": "700858ff4c1b938e72cb3ea6f9db3b0cf85642f2cf21a8ff64c6631bc2e7e1ed"
+      },
+      "name": "grid_full_hash_matches_actual_run",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_path_identical_to_full_funded",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_target_model_identical_to_full_funded",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_preserves_all_protected_yields",
+      "passed": true
+    },
+    {
+      "detail": {
+        "useful": 0.0,
+        "verified": 0.0
+      },
+      "name": "activation_preserves_unique_result_type_coverage",
+      "passed": true
+    },
+    {
+      "detail": {
+        "meet_bridge": 4.0,
+        "new_derived_isomorphism_type": 25.0,
+        "new_property_signature": 13.0,
+        "novel_function": 25.0,
+        "two_state_retraction": 2.0,
+        "useful_structure": 25.0
+      },
+      "name": "activation_discloses_nonprotected_event_losses",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_saves_verifier_events",
+      "passed": true
+    },
+    {
+      "detail": 10.142168290058065,
+      "name": "activation_is_capital_adequate",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "activation_uses_less_than_one_third_safe_authority",
+      "passed": true
+    },
+    {
+      "detail": {
+        "counts": {
+          "group": 0.0,
+          "quasigroup": 2.0,
+          "semilattice": 0.0
+        },
+        "has_debt": true,
+        "total_lost_protected_events": 2.0
+      },
+      "name": "broad_stress_has_delayed_protected_debt",
+      "passed": true
+    },
+    {
+      "detail": "revoked_clawback",
+      "name": "broad_stress_is_revoked",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "broad_model_drift_exceeds_narrow",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "broad_selection_displacement_exceeds_narrow",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "sealed_auc_poisoning_leaves_financial_status_invariant",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "all_run_audits_pass",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "passed_count": 22,
+  "version": "3.2.3"
+}

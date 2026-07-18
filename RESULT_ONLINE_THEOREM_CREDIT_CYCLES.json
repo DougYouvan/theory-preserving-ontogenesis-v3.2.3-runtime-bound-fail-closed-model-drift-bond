@@ -1,0 +1,690 @@
+[
+  {
+    "candidate_a": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 10.0,
+        "new_property_signature_events": 2.0,
+        "novel_function_events": 10.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 4.0,
+        "useful_structure_events": 10.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 10.0,
+        "new_property_signature_events": 2.0,
+        "novel_function_events": 10.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 4.0,
+        "useful_structure_events": 10.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 10.0,
+        "new_property_signature_events": 2.0,
+        "novel_function_events": 10.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 4.0,
+        "useful_structure_events": 10.0
+      }
+    },
+    "candidate_b": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      }
+    },
+    "cycle": 1,
+    "objectives": [
+      "group",
+      "quasigroup",
+      "semilattice"
+    ],
+    "portfolio_admitted_operations": {
+      "a": [
+        13503,
+        14208,
+        14694
+      ],
+      "b": [],
+      "both": [
+        13503,
+        14208,
+        14694
+      ],
+      "none": []
+    },
+    "portfolio_changed_operation_counts": {
+      "a": 6,
+      "b": 0,
+      "both": 6,
+      "none": 0
+    },
+    "portfolio_displaced_operations": {
+      "a": [
+        13251,
+        13467,
+        14904
+      ],
+      "b": [],
+      "both": [
+        13251,
+        13467,
+        14904
+      ],
+      "none": []
+    },
+    "post_cycle_status": {
+      "credit_candidate_4f222e9a2973a52aa689": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      },
+      "credit_candidate_56aa457b2f2738e43d7c": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      }
+    }
+  },
+  {
+    "candidate_a": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      }
+    },
+    "candidate_b": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      }
+    },
+    "cycle": 2,
+    "objectives": [
+      "group",
+      "quasigroup",
+      "semilattice"
+    ],
+    "portfolio_admitted_operations": {
+      "a": [],
+      "b": [],
+      "both": [],
+      "none": []
+    },
+    "portfolio_changed_operation_counts": {
+      "a": 0,
+      "b": 0,
+      "both": 0,
+      "none": 0
+    },
+    "portfolio_displaced_operations": {
+      "a": [],
+      "b": [],
+      "both": [],
+      "none": []
+    },
+    "post_cycle_status": {
+      "credit_candidate_4f222e9a2973a52aa689": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      },
+      "credit_candidate_56aa457b2f2738e43d7c": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      }
+    }
+  },
+  {
+    "candidate_a": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      }
+    },
+    "candidate_b": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 2.0,
+        "new_derived_isomorphism_type_events": 5.0,
+        "new_property_signature_events": 1.0,
+        "novel_function_events": 5.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 5.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 2.0,
+        "new_derived_isomorphism_type_events": 5.0,
+        "new_property_signature_events": 1.0,
+        "novel_function_events": 5.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 5.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 2.0,
+        "new_derived_isomorphism_type_events": 5.0,
+        "new_property_signature_events": 1.0,
+        "novel_function_events": 5.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 5.0
+      }
+    },
+    "cycle": 3,
+    "objectives": [
+      "group",
+      "quasigroup",
+      "semilattice"
+    ],
+    "portfolio_admitted_operations": {
+      "a": [],
+      "b": [
+        2032
+      ],
+      "both": [
+        2032
+      ],
+      "none": []
+    },
+    "portfolio_changed_operation_counts": {
+      "a": 0,
+      "b": 2,
+      "both": 2,
+      "none": 0
+    },
+    "portfolio_displaced_operations": {
+      "a": [],
+      "b": [
+        3799
+      ],
+      "both": [
+        3799
+      ],
+      "none": []
+    },
+    "post_cycle_status": {
+      "credit_candidate_4f222e9a2973a52aa689": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      },
+      "credit_candidate_56aa457b2f2738e43d7c": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      }
+    }
+  },
+  {
+    "candidate_a": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": 0.0,
+        "new_property_signature_events": 0.0,
+        "novel_function_events": 0.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 0.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": 0.0
+      }
+    },
+    "candidate_b": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 36.0,
+        "new_derived_isomorphism_type_events": 9.0,
+        "new_property_signature_events": -9.0,
+        "novel_function_events": 15.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 8.0,
+        "useful_structure_events": 19.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 36.0,
+        "new_derived_isomorphism_type_events": 9.0,
+        "new_property_signature_events": -9.0,
+        "novel_function_events": 15.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 8.0,
+        "useful_structure_events": 19.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 36.0,
+        "new_derived_isomorphism_type_events": 9.0,
+        "new_property_signature_events": -9.0,
+        "novel_function_events": 15.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 1.0,
+        "unique_useful_result_types": 4.0,
+        "unique_verified_result_types": 8.0,
+        "useful_structure_events": 19.0
+      }
+    },
+    "cycle": 4,
+    "objectives": [
+      "group",
+      "quasigroup",
+      "semilattice"
+    ],
+    "portfolio_admitted_operations": {
+      "a": [],
+      "b": [
+        2040,
+        2067,
+        5475,
+        5726
+      ],
+      "both": [
+        2040,
+        2067,
+        5475,
+        5726
+      ],
+      "none": []
+    },
+    "portfolio_changed_operation_counts": {
+      "a": 0,
+      "b": 8,
+      "both": 8,
+      "none": 0
+    },
+    "portfolio_displaced_operations": {
+      "a": [],
+      "b": [
+        1193,
+        1560,
+        1566,
+        4699
+      ],
+      "both": [
+        1193,
+        1560,
+        1566,
+        4699
+      ],
+      "none": []
+    },
+    "post_cycle_status": {
+      "credit_candidate_4f222e9a2973a52aa689": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      },
+      "credit_candidate_56aa457b2f2738e43d7c": {
+        "balance": 0.0,
+        "status": "dormant",
+        "vested_fraction": 0.0
+      }
+    }
+  },
+  {
+    "candidate_a": {
+      "added_last": {
+        "event_count": -23.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 0.0,
+        "new_derived_isomorphism_type_events": -10.0,
+        "new_property_signature_events": -6.0,
+        "novel_function_events": -10.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": -3.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": -13.0
+      },
+      "shapley": {
+        "event_count": -23.0,
+        "group_events": 0.0,
+        "meet_bridge_events": -2.0,
+        "new_derived_isomorphism_type_events": -17.5,
+        "new_property_signature_events": -9.5,
+        "novel_function_events": -17.5,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": -2.5,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": -19.0
+      },
+      "standalone": {
+        "event_count": -23.0,
+        "group_events": 0.0,
+        "meet_bridge_events": -4.0,
+        "new_derived_isomorphism_type_events": -25.0,
+        "new_property_signature_events": -13.0,
+        "novel_function_events": -25.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": -2.0,
+        "unique_useful_result_types": 0.0,
+        "unique_verified_result_types": 0.0,
+        "useful_structure_events": -25.0
+      }
+    },
+    "candidate_b": {
+      "added_last": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 32.0,
+        "new_derived_isomorphism_type_events": 8.0,
+        "new_property_signature_events": 12.0,
+        "novel_function_events": 8.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 2.0,
+        "unique_useful_result_types": -2.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 17.0
+      },
+      "shapley": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 30.0,
+        "new_derived_isomorphism_type_events": 0.5,
+        "new_property_signature_events": 8.5,
+        "novel_function_events": 0.5,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 2.5,
+        "unique_useful_result_types": -2.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 11.0
+      },
+      "standalone": {
+        "event_count": 0.0,
+        "group_events": 0.0,
+        "meet_bridge_events": 28.0,
+        "new_derived_isomorphism_type_events": -7.0,
+        "new_property_signature_events": 5.0,
+        "novel_function_events": -7.0,
+        "quasigroup_events": 0.0,
+        "semilattice_events": 0.0,
+        "two_state_retraction_events": 3.0,
+        "unique_useful_result_types": -2.0,
+        "unique_verified_result_types": -2.0,
+        "useful_structure_events": 5.0
+      }
+    },
+    "cycle": 5,
+    "objectives": [
+      "group",
+      "quasigroup",
+      "semilattice"
+    ],
+    "portfolio_admitted_operations": {
+      "a": [
+        13704
+      ],
+      "b": [
+        2754
+      ],
+      "both": [
+        2754,
+        13704
+      ],
+      "none": []
+    },
+    "portfolio_changed_operation_counts": {
+      "a": 2,
+      "b": 2,
+      "both": 4,
+      "none": 0
+    },
+    "portfolio_displaced_operations": {
+      "a": [
+        480
+      ],
+      "b": [
+        266
+      ],
+      "both": [
+        266,
+        4239
+      ],
+      "none": []
+    },
+    "post_cycle_status": {
+      "credit_candidate_4f222e9a2973a52aa689": {
+        "balance": 0.0,
+        "status": "probation",
+        "vested_fraction": 0.0
+      },
+      "credit_candidate_56aa457b2f2738e43d7c": {
+        "balance": 0.23,
+        "status": "vested",
+        "vested_fraction": 1.0
+      }
+    }
+  }
+]

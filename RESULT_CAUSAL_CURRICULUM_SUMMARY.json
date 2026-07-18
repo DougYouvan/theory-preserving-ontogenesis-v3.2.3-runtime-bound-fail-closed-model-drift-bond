@@ -1,0 +1,121 @@
+{
+  "active_minus_matched_baseline_mean_roc_auc": 0.014487010097287478,
+  "active_test_mean_roc_auc": 0.8748900898167299,
+  "authority": "candidate results and rule certification are exact finite computations; learned models only order acquisition",
+  "bootstrap_operation_count": 128,
+  "cycle_count": 5,
+  "distinct_objective_sets": 1,
+  "final_active_event_count": 26667,
+  "final_active_operation_count": 768,
+  "final_discoveries": {
+    "event_count": 26667,
+    "operation_count": 768,
+    "target_positive_events": {
+      "group": 10,
+      "meet_bridge": 3360,
+      "new_derived_isomorphism_type": 17789,
+      "new_property_signature": 10499,
+      "novel_function": 18667,
+      "quasigroup": 72,
+      "semilattice": 231,
+      "two_state_retraction": 1066,
+      "useful_structure": 18814
+    },
+    "target_positive_operations": {
+      "group": 5,
+      "meet_bridge": 358,
+      "new_derived_isomorphism_type": 740,
+      "new_property_signature": 733,
+      "novel_function": 742,
+      "quasigroup": 22,
+      "semilattice": 85,
+      "two_state_retraction": 509,
+      "useful_structure": 749
+    },
+    "unique_useful_result_types": 1786,
+    "unique_verified_result_types": 2251
+  },
+  "global_certificate_sha256": "58ee8394dd3f67e06ad87688fa0d527fd6cec690614c5cde5c6c81946cbe6e8d",
+  "global_certificate_source": "RESULT_GLOBAL_PREDICATE_CERTIFICATE.json",
+  "globally_certified_new_rules": 670,
+  "globally_rejected_provisional_rules": 22,
+  "matched_baseline_discoveries": {
+    "event_count": 28481,
+    "operation_count": 768,
+    "target_positive_events": {
+      "group": 6,
+      "meet_bridge": 2644,
+      "new_derived_isomorphism_type": 20269,
+      "new_property_signature": 11089,
+      "novel_function": 21214,
+      "quasigroup": 44,
+      "semilattice": 101,
+      "two_state_retraction": 1070,
+      "useful_structure": 21019
+    },
+    "target_positive_operations": {
+      "group": 3,
+      "meet_bridge": 388,
+      "new_derived_isomorphism_type": 755,
+      "new_property_signature": 750,
+      "novel_function": 755,
+      "quasigroup": 13,
+      "semilattice": 34,
+      "two_state_retraction": 568,
+      "useful_structure": 762
+    },
+    "unique_useful_result_types": 2006,
+    "unique_verified_result_types": 2519
+  },
+  "matched_baseline_test_mean_roc_auc": 0.8604030797194424,
+  "memory_selection_filter_enabled": true,
+  "memory_selection_filter_rule_count": 2,
+  "objective_policy": "rare_core",
+  "orbit_budget_per_cycle": 128,
+  "prior_episode_transfer_rule_count": 1,
+  "protocol": "causal exact acquisition with verifier-blind proposals",
+  "rare_target_enrichment": {
+    "group": {
+      "active_positive_events": 10,
+      "active_positive_operations": 5,
+      "baseline_positive_events": 6,
+      "baseline_positive_operations": 3,
+      "event_enrichment_ratio": 1.6666666666666667
+    },
+    "meet_bridge": {
+      "active_positive_events": 3360,
+      "active_positive_operations": 358,
+      "baseline_positive_events": 2644,
+      "baseline_positive_operations": 388,
+      "event_enrichment_ratio": 1.2708018154311649
+    },
+    "quasigroup": {
+      "active_positive_events": 72,
+      "active_positive_operations": 22,
+      "baseline_positive_events": 44,
+      "baseline_positive_operations": 13,
+      "event_enrichment_ratio": 1.6363636363636365
+    },
+    "semilattice": {
+      "active_positive_events": 231,
+      "active_positive_operations": 85,
+      "baseline_positive_events": 101,
+      "baseline_positive_operations": 34,
+      "event_enrichment_ratio": 2.287128712871287
+    },
+    "two_state_retraction": {
+      "active_positive_events": 1066,
+      "active_positive_operations": 509,
+      "baseline_positive_events": 1070,
+      "baseline_positive_operations": 568,
+      "event_enrichment_ratio": 0.9962616822429906
+    }
+  },
+  "scout_proposals_per_operation": 8,
+  "selections_with_positive_memory_bonus": 106,
+  "selections_with_transfer_bonus": 25,
+  "theorem_memory_used_for_selection": true,
+  "utility_model_used_for_selection": false,
+  "validation_promoted_memory_rules": 692,
+  "version": "3.2.1"
+}

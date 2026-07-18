@@ -1,0 +1,24 @@
+{
+  "goal": "balanced_rare_structure",
+  "portfolio": "both",
+  "priorities": [
+    [
+      "max",
+      "minimum_rare_yield_ratio"
+    ],
+    [
+      "max",
+      "mean_roc_auc"
+    ],
+    [
+      "max",
+      "unique_useful_result_types"
+    ]
+  ],
+  "rule_ids": [
+    "curr_79b83016a101cad8e666",
+    "curr_ba459ff8f6dc061deb43"
+  ],
+  "source_recommendations": "RESULT_THEOREM_GOAL_RECOMMENDATIONS.json",
+  "version": "2.8.0-dev"
+}

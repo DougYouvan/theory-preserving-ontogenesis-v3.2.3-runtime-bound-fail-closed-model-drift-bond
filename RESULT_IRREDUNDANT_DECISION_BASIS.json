@@ -1,0 +1,34 @@
+[
+  {
+    "first_discovery_cycle": 0,
+    "first_validation_cycle": 0,
+    "global_valid_posthoc": true,
+    "premises": [
+      "has_short_quasigroup"
+    ],
+    "rule_id": "curr_79b83016a101cad8e666",
+    "support": 9,
+    "target_atom": "search_has_quasigroup",
+    "valid": true,
+    "validation_minimal_counterexample": null,
+    "validation_support": 1,
+    "validation_valid": true,
+    "validation_violation_count": 0
+  },
+  {
+    "first_discovery_cycle": 0,
+    "first_validation_cycle": 0,
+    "global_valid_posthoc": true,
+    "premises": [
+      "has_short_full_semilattice"
+    ],
+    "rule_id": "curr_ba459ff8f6dc061deb43",
+    "support": 15,
+    "target_atom": "search_has_semilattice",
+    "valid": true,
+    "validation_minimal_counterexample": null,
+    "validation_support": 16,
+    "validation_valid": true,
+    "validation_violation_count": 0
+  }
+]

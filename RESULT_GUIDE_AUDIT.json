@@ -1,0 +1,82 @@
+{
+  "check_count": 14,
+  "checks": [
+    {
+      "detail": 38829,
+      "name": "split_disjoint",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "premise_group_isolation",
+      "passed": true
+    },
+    {
+      "detail": 2588,
+      "name": "classifier_nonempty",
+      "passed": true
+    },
+    {
+      "detail": 0.322,
+      "name": "classifier_threshold",
+      "passed": true
+    },
+    {
+      "detail": 0.9746365251311481,
+      "name": "classifier_auc_above_chance",
+      "passed": true
+    },
+    {
+      "detail": [
+        0.9746365251311481,
+        0.7841490188356219
+      ],
+      "name": "classifier_beats_prior_auc",
+      "passed": true
+    },
+    {
+      "detail": 0.16636815614274356,
+      "name": "classifier_probabilities_finite",
+      "passed": true
+    },
+    {
+      "detail": 125,
+      "name": "counterexample_classes",
+      "passed": true
+    },
+    {
+      "detail": 0.9512195121951219,
+      "name": "counterexample_top5_nontrivial",
+      "passed": true
+    },
+    {
+      "detail": 0.8368553275219861,
+      "name": "utility_rank_positive",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "model_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": 26,
+      "name": "deep_score_range",
+      "passed": true
+    },
+    {
+      "detail": 11,
+      "name": "deep_counterexample_sample",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "deep_feature_answer_blindness",
+      "passed": true
+    }
+  ],
+  "deep": true,
+  "passed": true,
+  "passed_count": 14,
+  "version": "2.5.0"
+}

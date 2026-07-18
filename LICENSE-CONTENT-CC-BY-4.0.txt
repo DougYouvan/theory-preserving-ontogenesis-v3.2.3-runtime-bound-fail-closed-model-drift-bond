@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Douglas C. Youvan
+
+The research documentation, frozen reports, and scholarly content in this
+repository may be shared and adapted for any purpose, provided appropriate
+credit is given, a link to the license is supplied, and changes are indicated.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode

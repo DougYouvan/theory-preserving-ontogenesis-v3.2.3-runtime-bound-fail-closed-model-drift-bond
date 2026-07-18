@@ -1,0 +1,97 @@
+{
+  "check_count": 17,
+  "checks": [
+    {
+      "detail": 124276,
+      "name": "unique_event_ids",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "operation_split_isolation",
+      "passed": true
+    },
+    {
+      "detail": 3330,
+      "name": "complete_orbit_coverage",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "event_result_exact",
+      "passed": true
+    },
+    {
+      "detail": 41747,
+      "name": "target_model_nonempty",
+      "passed": true
+    },
+    {
+      "detail": 12,
+      "name": "utility_model_nonempty",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "target_model_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "utility_model_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": 0.9126464135858723,
+      "name": "novelty_auc_above_chance",
+      "passed": true
+    },
+    {
+      "detail": 1.0,
+      "name": "retraction_top5_nontrivial",
+      "passed": true
+    },
+    {
+      "detail": 0.684981684981685,
+      "name": "bridge_top5_nontrivial",
+      "passed": true
+    },
+    {
+      "detail": [
+        0.8214890377750467,
+        0.679733783133549
+      ],
+      "name": "utility_beats_hash_ndcg",
+      "passed": true
+    },
+    {
+      "detail": 0.48011596145297875,
+      "name": "utility_rank_positive",
+      "passed": true
+    },
+    {
+      "detail": 48,
+      "name": "deep_result_reexecution",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "deep_feature_answer_blindness",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "deep_utility_uses_learned_scores_only",
+      "passed": true
+    },
+    {
+      "detail": 40,
+      "name": "deep_seed_candidates_present",
+      "passed": true
+    }
+  ],
+  "deep": true,
+  "passed": true,
+  "passed_count": 17,
+  "version": "2.5.0"
+}

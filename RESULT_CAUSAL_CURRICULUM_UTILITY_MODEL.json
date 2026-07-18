@@ -1,0 +1,21 @@
+{
+  "authority": "advisory aggregation of learned target scores; exact semantics remains authoritative",
+  "feature_count": 12,
+  "model_type": "target_ensemble_linear_term_utility_guide",
+  "schema_version": 1,
+  "version": "2.5.0",
+  "weights": {
+    "arity=1": 0.286719838188,
+    "arity=2": -0.018401592117,
+    "bias": 0.141202249494,
+    "target_probability:group": -3.48e-10,
+    "target_probability:meet_bridge": 0.384423544394,
+    "target_probability:new_derived_isomorphism_type": 0.299090633951,
+    "target_probability:new_property_signature": 0.056898781626,
+    "target_probability:novel_function": -0.002674775589,
+    "target_probability:quasigroup": 7.7727936e-05,
+    "target_probability:semilattice": 1.410995035269,
+    "target_probability:two_state_retraction": 0.044072369812,
+    "target_probability:useful_structure": -0.046882290542
+  }
+}

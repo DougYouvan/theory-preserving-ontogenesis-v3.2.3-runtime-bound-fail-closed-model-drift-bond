@@ -1,0 +1,464 @@
+{
+  "credit_candidate_4f222e9a2973a52aa689": {
+    "admission_source": "forced stress deployment; not funded by online ledger",
+    "authority_utilization_fraction_of_gross_capital": 0.0,
+    "base_bond_requirement": 0.02177200397963255,
+    "bond_coverage_ratio": 0.0,
+    "bond_sizing_model_drift": 0.11164500523249965,
+    "candidate_id": "credit_candidate_4f222e9a2973a52aa689",
+    "capital_adequate": false,
+    "clawback_liability": 0.1604014400916216,
+    "delayed_protected_debt": {
+      "counts": {
+        "group": 0.0,
+        "quasigroup": 2.0,
+        "semilattice": 0.0
+      },
+      "has_debt": true,
+      "total_lost_protected_events": 2.0
+    },
+    "delayed_result_delta_vs_control": {
+      "active_minus_baseline_mean_roc_auc": 7.05421968727471e-07,
+      "event_count": 0.0,
+      "group_events": 0.0,
+      "mean_roc_auc": 7.05421968727471e-07,
+      "meet_bridge_events": 32.0,
+      "new_derived_isomorphism_type_events": -16.0,
+      "new_property_signature_events": 2.0,
+      "novel_function_events": -11.0,
+      "quasigroup_events": -2.0,
+      "semilattice_events": 0.0,
+      "two_state_retraction_events": 7.0,
+      "unique_useful_result_types": -2.0,
+      "unique_verified_result_types": -2.0,
+      "useful_structure_events": 2.0
+    },
+    "deployed_authority_credit": 0.014033361919581802,
+    "model_drift_surcharge": 0.007738642060050747,
+    "nonprotected_event_loss_vector": {
+      "meet_bridge": 0.0,
+      "new_derived_isomorphism_type": 16.0,
+      "new_property_signature": 0.0,
+      "novel_function": 11.0,
+      "two_state_retraction": 0.0,
+      "useful_structure": 0.0
+    },
+    "online_gross_capital": 0.0,
+    "post_episode_status": "revoked_clawback",
+    "protected_debt_notional": 0.13862943611198905,
+    "retained_capital_after_deployment": -0.014033361919581802,
+    "selection_distribution_displacement": {
+      "cycle_rows": [
+        {
+          "admitted_operations": [],
+          "cycle": 1,
+          "displaced_operations": [],
+          "symmetric_difference_count": 0
+        },
+        {
+          "admitted_operations": [],
+          "cycle": 2,
+          "displaced_operations": [],
+          "symmetric_difference_count": 0
+        },
+        {
+          "admitted_operations": [
+            2032
+          ],
+          "cycle": 3,
+          "displaced_operations": [
+            3799
+          ],
+          "symmetric_difference_count": 2
+        },
+        {
+          "admitted_operations": [
+            2040,
+            2067,
+            2754,
+            5475,
+            5726
+          ],
+          "cycle": 4,
+          "displaced_operations": [
+            1193,
+            1560,
+            1566,
+            1807,
+            4699
+          ],
+          "symmetric_difference_count": 10
+        },
+        {
+          "admitted_operations": [
+            1560,
+            1566,
+            4699,
+            5256,
+            6411
+          ],
+          "cycle": 5,
+          "displaced_operations": [
+            266,
+            2040,
+            2067,
+            5475,
+            5726
+          ],
+          "symmetric_difference_count": 10
+        }
+      ],
+      "operation_cycle_symmetric_difference_count": 22,
+      "unique_admitted_operation_count": 11,
+      "unique_displaced_operation_count": 11,
+      "unique_operation_symmetric_difference_count": 15
+    },
+    "target_model_drift": {
+      "all_target_max_parameter_relative_l2_difference": 0.11205073106401159,
+      "candidate_model_sha256": "850befda42289a10f970f3534cfd7f0ba105a045d1e21a0fdb34f0b5b4521c7b",
+      "control_model_sha256": "316c2103496acad3240743b8bd0d9005f54b30c9306067430f67c76b96d5a074",
+      "legacy_weight_only_metrics": {
+        "all_target_max_relative_l2_difference": 0.11205706285768072,
+        "protected_max_relative_l2_difference": 0.11165939573510572,
+        "protected_mean_relative_l2_difference": 0.10771634355856331
+      },
+      "metric_definition": "relative L2 displacement of serialized target-guide parameters; the primary metric includes the prior/intercept and token weights",
+      "models_identical": false,
+      "protected_max_parameter_relative_l2_difference": 0.11164500523249965,
+      "protected_mean_parameter_relative_l2_difference": 0.10770079118552538,
+      "targets": {
+        "group": {
+          "negative_event_count_delta": 0,
+          "parameter_l2_difference_including_prior": 41.94022267003953,
+          "parameter_relative_l2_difference_including_prior": 0.10670247267656646,
+          "positive_event_count_delta": 0,
+          "prior_delta": 0.0,
+          "weight_l2_difference": 41.94022267003953,
+          "weight_max_absolute_difference": 3.7712764059129515,
+          "weight_relative_l2_difference": 0.10672310825384439,
+          "weight_rms_difference": 0.3644771773922934
+        },
+        "meet_bridge": {
+          "negative_event_count_delta": -32,
+          "parameter_l2_difference_including_prior": 19.029515881332443,
+          "parameter_relative_l2_difference_including_prior": 0.11205073106401159,
+          "positive_event_count_delta": 32,
+          "prior_delta": 0.011026911589919086,
+          "weight_l2_difference": 19.029512686485287,
+          "weight_max_absolute_difference": 4.349744038087474,
+          "weight_relative_l2_difference": 0.11205706285768072,
+          "weight_rms_difference": 0.165374016387273
+        },
+        "new_derived_isomorphism_type": {
+          "negative_event_count_delta": 16,
+          "parameter_l2_difference_including_prior": 11.275547112310099,
+          "parameter_relative_l2_difference_including_prior": 0.08697887539585625,
+          "positive_event_count_delta": -16,
+          "prior_delta": -0.00269943801914474,
+          "weight_l2_difference": 11.27554678917874,
+          "weight_max_absolute_difference": 1.926065090107648,
+          "weight_relative_l2_difference": 0.0869801286994966,
+          "weight_rms_difference": 0.09782288961471419
+        },
+        "new_property_signature": {
+          "negative_event_count_delta": -2,
+          "parameter_l2_difference_including_prior": 12.936431840981493,
+          "parameter_relative_l2_difference_including_prior": 0.08948819926912983,
+          "positive_event_count_delta": 2,
+          "prior_delta": 0.0003138601040810207,
+          "weight_l2_difference": 12.9364318371741,
+          "weight_max_absolute_difference": 2.0690445466172367,
+          "weight_relative_l2_difference": 0.08948859719769826,
+          "weight_rms_difference": 0.11223217527957488
+        },
+        "novel_function": {
+          "negative_event_count_delta": 11,
+          "parameter_l2_difference_including_prior": 10.887450564328427,
+          "parameter_relative_l2_difference_including_prior": 0.08810998686577483,
+          "positive_event_count_delta": -11,
+          "prior_delta": -0.0019629575891128015,
+          "weight_l2_difference": 10.887450387372283,
+          "weight_max_absolute_difference": 1.8773908405675135,
+          "weight_relative_l2_difference": 0.08811206459924603,
+          "weight_rms_difference": 0.09445589445398142
+        },
+        "quasigroup": {
+          "negative_event_count_delta": 2,
+          "parameter_l2_difference_including_prior": 40.25685181662541,
+          "parameter_relative_l2_difference_including_prior": 0.11164500523249965,
+          "positive_event_count_delta": -2,
+          "prior_delta": -0.028057845071034038,
+          "weight_l2_difference": 40.25684203887665,
+          "weight_max_absolute_difference": 5.676158336142143,
+          "weight_relative_l2_difference": 0.11165939573510572,
+          "weight_rms_difference": 0.34984793172161166
+        },
+        "semilattice": {
+          "negative_event_count_delta": 0,
+          "parameter_l2_difference_including_prior": 32.52636516761141,
+          "parameter_relative_l2_difference_including_prior": 0.10475489564751003,
+          "positive_event_count_delta": 0,
+          "prior_delta": 0.0,
+          "weight_l2_difference": 32.52636516761141,
+          "weight_max_absolute_difference": 2.9698073898701587,
+          "weight_relative_l2_difference": 0.10476652668673983,
+          "weight_rms_difference": 0.2826670201632204
+        },
+        "two_state_retraction": {
+          "negative_event_count_delta": -7,
+          "parameter_l2_difference_including_prior": 0.17795888469323445,
+          "parameter_relative_l2_difference_including_prior": 0.009717685553339059,
+          "positive_event_count_delta": 7,
+          "prior_delta": 0.010559816074997952,
+          "weight_l2_difference": 0.17764530651194285,
+          "weight_max_absolute_difference": 0.13420672065784545,
+          "weight_relative_l2_difference": 0.009704007086053438,
+          "weight_rms_difference": 0.01803714807208875
+        },
+        "useful_structure": {
+          "negative_event_count_delta": -2,
+          "parameter_l2_difference_including_prior": 10.110739645009982,
+          "parameter_relative_l2_difference_including_prior": 0.08276641375591665,
+          "positive_event_count_delta": 2,
+          "prior_delta": 0.0003609151400042476,
+          "weight_l2_difference": 10.11073963856833,
+          "weight_max_absolute_difference": 1.8835835165592945,
+          "weight_relative_l2_difference": 0.08276853816361938,
+          "weight_rms_difference": 0.08771741061249444
+        }
+      }
+    },
+    "total_lost_nonprotected_events": 27.0,
+    "unique_result_type_delta": {
+      "useful": -2.0,
+      "verified": -2.0
+    }
+  },
+  "credit_candidate_56aa457b2f2738e43d7c": {
+    "admission_source": "online shadow ledger vested capital",
+    "authority_utilization_fraction_of_gross_capital": 0.0813694516309501,
+    "base_bond_requirement": 0.022677596488460877,
+    "bond_coverage_ratio": 10.142168290058065,
+    "bond_sizing_model_drift": 0.05716855993183479,
+    "candidate_id": "credit_candidate_56aa457b2f2738e43d7c",
+    "capital_adequate": true,
+    "clawback_liability": 0.0,
+    "delayed_protected_debt": {
+      "counts": {
+        "group": 0.0,
+        "quasigroup": 0.0,
+        "semilattice": 0.0
+      },
+      "has_debt": false,
+      "total_lost_protected_events": 0.0
+    },
+    "delayed_result_delta_vs_control": {
+      "active_minus_baseline_mean_roc_auc": 5.335354257396396e-06,
+      "event_count": -23.0,
+      "group_events": 0.0,
+      "mean_roc_auc": 5.335354257396396e-06,
+      "meet_bridge_events": -4.0,
+      "new_derived_isomorphism_type_events": -25.0,
+      "new_property_signature_events": -13.0,
+      "novel_function_events": -25.0,
+      "quasigroup_events": 0.0,
+      "semilattice_events": 0.0,
+      "two_state_retraction_events": -2.0,
+      "unique_useful_result_types": 0.0,
+      "unique_verified_result_types": 0.0,
+      "useful_structure_events": -25.0
+    },
+    "deployed_authority_credit": 0.018714973875118522,
+    "model_drift_surcharge": 0.003962622613342354,
+    "nonprotected_event_loss_vector": {
+      "meet_bridge": 4.0,
+      "new_derived_isomorphism_type": 25.0,
+      "new_property_signature": 13.0,
+      "novel_function": 25.0,
+      "two_state_retraction": 2.0,
+      "useful_structure": 25.0
+    },
+    "online_gross_capital": 0.23,
+    "post_episode_status": "matured_bonded",
+    "protected_debt_notional": 0.0,
+    "retained_capital_after_deployment": 0.21128502612488148,
+    "selection_distribution_displacement": {
+      "cycle_rows": [
+        {
+          "admitted_operations": [
+            13503,
+            14208,
+            14694
+          ],
+          "cycle": 1,
+          "displaced_operations": [
+            13251,
+            13467,
+            14904
+          ],
+          "symmetric_difference_count": 6
+        },
+        {
+          "admitted_operations": [
+            13251,
+            13467,
+            14904
+          ],
+          "cycle": 2,
+          "displaced_operations": [
+            13503,
+            14208,
+            14694
+          ],
+          "symmetric_difference_count": 6
+        },
+        {
+          "admitted_operations": [],
+          "cycle": 3,
+          "displaced_operations": [],
+          "symmetric_difference_count": 0
+        },
+        {
+          "admitted_operations": [],
+          "cycle": 4,
+          "displaced_operations": [],
+          "symmetric_difference_count": 0
+        },
+        {
+          "admitted_operations": [
+            13704
+          ],
+          "cycle": 5,
+          "displaced_operations": [
+            480
+          ],
+          "symmetric_difference_count": 2
+        }
+      ],
+      "operation_cycle_symmetric_difference_count": 14,
+      "unique_admitted_operation_count": 7,
+      "unique_displaced_operation_count": 7,
+      "unique_operation_symmetric_difference_count": 8
+    },
+    "target_model_drift": {
+      "all_target_max_parameter_relative_l2_difference": 0.05716855993183479,
+      "candidate_model_sha256": "3cba1f96af0f6b5d34d6555dbb24faafdc4c2df1e209c8ebfaf52accc5eb6c77",
+      "control_model_sha256": "316c2103496acad3240743b8bd0d9005f54b30c9306067430f67c76b96d5a074",
+      "legacy_weight_only_metrics": {
+        "all_target_max_relative_l2_difference": 0.057179615926720724,
+        "protected_max_relative_l2_difference": 0.057179615926720724,
+        "protected_mean_relative_l2_difference": 0.056859785468435814
+      },
+      "metric_definition": "relative L2 displacement of serialized target-guide parameters; the primary metric includes the prior/intercept and token weights",
+      "models_identical": false,
+      "protected_max_parameter_relative_l2_difference": 0.05716855993183479,
+      "protected_mean_parameter_relative_l2_difference": 0.056851558968003334,
+      "targets": {
+        "group": {
+          "negative_event_count_delta": -20,
+          "parameter_l2_difference_including_prior": 22.470539558482184,
+          "parameter_relative_l2_difference_including_prior": 0.05716855993183479,
+          "positive_event_count_delta": 0,
+          "prior_delta": 0.0008381351983564045,
+          "weight_l2_difference": 22.47053954285126,
+          "weight_max_absolute_difference": 3.7712675988514492,
+          "weight_relative_l2_difference": 0.057179615926720724,
+          "weight_rms_difference": 0.19569216291856667
+        },
+        "meet_bridge": {
+          "negative_event_count_delta": -16,
+          "parameter_l2_difference_including_prior": 6.980223271145856,
+          "parameter_relative_l2_difference_including_prior": 0.04110136723389698,
+          "positive_event_count_delta": -4,
+          "prior_delta": -0.00040950293130959103,
+          "weight_l2_difference": 6.980223259133872,
+          "weight_max_absolute_difference": 2.8937867165754767,
+          "weight_relative_l2_difference": 0.04110369663143891,
+          "weight_rms_difference": 0.06078959451015777
+        },
+        "new_derived_isomorphism_type": {
+          "negative_event_count_delta": 2,
+          "parameter_l2_difference_including_prior": 5.228031067023088,
+          "parameter_relative_l2_difference_including_prior": 0.040328709393428565,
+          "positive_event_count_delta": -25,
+          "prior_delta": -0.0016296254742296234,
+          "weight_l2_difference": 5.2280308130384405,
+          "weight_max_absolute_difference": 1.9233686431902273,
+          "weight_relative_l2_difference": 0.040329289697900166,
+          "weight_rms_difference": 0.04545254615290838
+        },
+        "new_property_signature": {
+          "negative_event_count_delta": -10,
+          "parameter_l2_difference_including_prior": 5.975802711112444,
+          "parameter_relative_l2_difference_including_prior": 0.04133781481466561,
+          "positive_event_count_delta": -13,
+          "prior_delta": -0.0006190929376399534,
+          "weight_l2_difference": 5.975802679043442,
+          "weight_max_absolute_difference": 1.5588520736040168,
+          "weight_relative_l2_difference": 0.04133799842249714,
+          "weight_rms_difference": 0.05195368137320472
+        },
+        "novel_function": {
+          "negative_event_count_delta": 2,
+          "parameter_l2_difference_including_prior": 4.788776774752041,
+          "parameter_relative_l2_difference_including_prior": 0.03875462453156557,
+          "positive_event_count_delta": -25,
+          "prior_delta": -0.0015883455914929012,
+          "weight_l2_difference": 4.788776511340119,
+          "weight_max_absolute_difference": 1.875861330054053,
+          "weight_relative_l2_difference": 0.038755536907699395,
+          "weight_rms_difference": 0.04163366536685519
+        },
+        "quasigroup": {
+          "negative_event_count_delta": -20,
+          "parameter_l2_difference_including_prior": 20.5956741620503,
+          "parameter_relative_l2_difference_including_prior": 0.05711833006870518,
+          "positive_event_count_delta": 0,
+          "prior_delta": 0.0008403185301517624,
+          "weight_l2_difference": 20.5956741449075,
+          "weight_max_absolute_difference": 3.4713601977792212,
+          "weight_relative_l2_difference": 0.05712570617329237,
+          "weight_rms_difference": 0.17936427438677938
+        },
+        "semilattice": {
+          "negative_event_count_delta": -20,
+          "parameter_l2_difference_including_prior": 17.471131756495726,
+          "parameter_relative_l2_difference_including_prior": 0.056267786903470014,
+          "positive_event_count_delta": 0,
+          "prior_delta": 0.0008459700608156595,
+          "weight_l2_difference": 17.47113173601436,
+          "weight_max_absolute_difference": 2.969798500388637,
+          "weight_relative_l2_difference": 0.05627403430529435,
+          "weight_rms_difference": 0.15215315820681155
+        },
+        "two_state_retraction": {
+          "negative_event_count_delta": -1,
+          "parameter_l2_difference_including_prior": 0.05538752501187707,
+          "parameter_relative_l2_difference_including_prior": 0.0030245107040929105,
+          "positive_event_count_delta": -2,
+          "prior_delta": -0.001298824188300074,
+          "weight_l2_difference": 0.05537229435980773,
+          "weight_max_absolute_difference": 0.030372412443867958,
+          "weight_relative_l2_difference": 0.0030247527918925727,
+          "weight_rms_difference": 0.00562220467328807
+        },
+        "useful_structure": {
+          "negative_event_count_delta": 2,
+          "parameter_l2_difference_including_prior": 4.771786800465522,
+          "parameter_relative_l2_difference_including_prior": 0.039061799091747965,
+          "positive_event_count_delta": -25,
+          "prior_delta": -0.001582576325288798,
+          "weight_l2_difference": 4.771786538032601,
+          "weight_max_absolute_difference": 1.8820552367451309,
+          "weight_relative_l2_difference": 0.03906279958740206,
+          "weight_rms_difference": 0.04148595438857046
+        }
+      }
+    },
+    "total_lost_nonprotected_events": 94.0,
+    "unique_result_type_delta": {
+      "useful": 0.0,
+      "verified": 0.0
+    }
+  }
+}

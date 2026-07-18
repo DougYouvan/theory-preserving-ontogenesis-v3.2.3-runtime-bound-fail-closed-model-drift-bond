@@ -1,0 +1,6237 @@
+{
+  "exact_implication_count": 239,
+  "exact_irredundant_implications": [
+    {
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "functionally_complete"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "full_unary_clone"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "simple"
+    },
+    {
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "surjective"
+    },
+    {
+      "premises": [
+        "surjective",
+        "rigid"
+      ],
+      "support": 17892,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "surjective",
+        "has_two_state_term_retraction"
+      ],
+      "support": 16680,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "simple",
+        "rigid"
+      ],
+      "support": 15888,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "simple",
+        "has_two_state_term_retraction"
+      ],
+      "support": 15090,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "rigid"
+      ],
+      "support": 696,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "idempotent",
+        "rigid"
+      ],
+      "support": 648,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_two_state_term_retraction"
+      ],
+      "support": 624,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "surjective"
+      ],
+      "support": 540,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "idempotent",
+        "simple"
+      ],
+      "support": 454,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "simple"
+      ],
+      "support": 381,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "rigid",
+        "has_short_quasigroup"
+      ],
+      "support": 120,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "premises": [
+        "associative",
+        "rigid"
+      ],
+      "support": 90,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "rigid"
+      ],
+      "support": 90,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_two_state_term_retraction"
+      ],
+      "support": 66,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_two_state_term_retraction"
+      ],
+      "support": 66,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "commutative",
+        "associative"
+      ],
+      "support": 63,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "commutative",
+        "semigroup"
+      ],
+      "support": 63,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 42,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "conservative",
+        "rigid"
+      ],
+      "support": 42,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "medial",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 42,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "medial",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 42,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 42,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "idempotent"
+      ],
+      "support": 35,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "idempotent",
+        "semigroup"
+      ],
+      "support": 35,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "commutative",
+        "idempotent"
+      ],
+      "support": 27,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "monoid"
+      ],
+      "support": 27,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "medial",
+        "monoid"
+      ],
+      "support": 27,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "conservative",
+        "simple"
+      ],
+      "support": 26,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "monoid",
+        "rigid"
+      ],
+      "support": 24,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "rigid"
+      ],
+      "support": 24,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "conservative"
+      ],
+      "support": 20,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "conservative",
+        "semigroup"
+      ],
+      "support": 20,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "band",
+        "rigid"
+      ],
+      "support": 18,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "band",
+        "rigid"
+      ],
+      "support": 18,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 18,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 18,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_two_state_term_retraction"
+      ],
+      "support": 18,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_two_state_term_retraction"
+      ],
+      "support": 18,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_two_state_term_retraction"
+      ],
+      "support": 18,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "conservative",
+        "medial"
+      ],
+      "support": 14,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "conservative",
+        "medial"
+      ],
+      "support": 14,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "conservative",
+        "medial"
+      ],
+      "support": 14,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "conservative",
+        "monoid"
+      ],
+      "support": 12,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "full_unary_clone",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "premises": [
+        "functionally_complete",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "full_unary_clone"
+    },
+    {
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "functionally_complete"
+    },
+    {
+      "premises": [
+        "has_two_state_term_retraction",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "full_unary_clone"
+    },
+    {
+      "premises": [
+        "has_two_state_term_retraction",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "functionally_complete"
+    },
+    {
+      "premises": [
+        "has_two_state_term_retraction",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "premises": [
+        "idempotent",
+        "monoid"
+      ],
+      "support": 12,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "idempotent",
+        "monoid"
+      ],
+      "support": 12,
+      "target": "conservative"
+    },
+    {
+      "premises": [
+        "medial",
+        "has_short_full_semilattice"
+      ],
+      "support": 12,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "medial",
+        "has_short_quasigroup"
+      ],
+      "support": 12,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "monoid",
+        "band"
+      ],
+      "support": 12,
+      "target": "conservative"
+    },
+    {
+      "premises": [
+        "rigid",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "full_unary_clone"
+    },
+    {
+      "premises": [
+        "rigid",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "functionally_complete"
+    },
+    {
+      "premises": [
+        "rigid",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "premises": [
+        "rigid",
+        "has_short_group"
+      ],
+      "support": 12,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "band",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "band",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "band",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "commutative",
+        "band"
+      ],
+      "support": 9,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "band"
+      ],
+      "support": 9,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "premises": [
+        "commutative",
+        "band"
+      ],
+      "support": 9,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "commutative",
+        "band"
+      ],
+      "support": 9,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "medial",
+        "has_short_group"
+      ],
+      "support": 9,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_full_semilattice"
+      ],
+      "support": 9,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "commutative",
+        "conservative"
+      ],
+      "support": 8,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_quasigroup"
+      ],
+      "support": 6,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_quasigroup"
+      ],
+      "support": 6,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "conservative",
+        "semilattice"
+      ],
+      "support": 6,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "conservative",
+        "semilattice"
+      ],
+      "support": 6,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "band"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "conservative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "idempotent"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_full_semilattice"
+      ],
+      "support": 6,
+      "target": "semilattice"
+    },
+    {
+      "premises": [
+        "monoid",
+        "semilattice"
+      ],
+      "support": 6,
+      "target": "conservative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "semilattice"
+      ],
+      "support": 6,
+      "target": "rigid"
+    },
+    {
+      "premises": [
+        "semilattice",
+        "rigid"
+      ],
+      "support": 6,
+      "target": "conservative"
+    },
+    {
+      "premises": [
+        "semilattice",
+        "rigid"
+      ],
+      "support": 6,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "associative",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "associative",
+        "quasigroup"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "associative",
+        "quasigroup"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "associative",
+        "quasigroup"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "associative",
+        "quasigroup"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "associative"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "commutative",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "semigroup"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "monoid",
+        "simple"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "monoid"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "monoid"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "monoid"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "semigroup"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "semigroup"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "semigroup"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "quasigroup",
+        "semigroup"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_group"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "has_short_quasigroup"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "commutative"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "essential_both"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "medial"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "premises": [
+        "semigroup",
+        "simple"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    }
+  ],
+  "false_single_premise_conjectures": [
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 351,
+      "minimal_counterexample_table": "000/111/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 81,
+      "minimal_counterexample_table": "000/010/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "associative"
+      ],
+      "support": 113,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 13473,
+      "minimal_counterexample_table": "000/111/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 15897,
+      "minimal_counterexample_table": "012/012/012",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 13473,
+      "minimal_counterexample_table": "000/111/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 13473,
+      "minimal_counterexample_table": "000/111/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "band"
+      ],
+      "support": 35,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "commutative"
+      ],
+      "support": 729,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 15651,
+      "minimal_counterexample_table": "002/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 15651,
+      "minimal_counterexample_table": "002/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 15897,
+      "minimal_counterexample_table": "012/012/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 15651,
+      "minimal_counterexample_table": "002/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 15651,
+      "minimal_counterexample_table": "002/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 15633,
+      "minimal_counterexample_table": "000/011/012",
+      "premises": [
+        "conservative"
+      ],
+      "support": 64,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "constant"
+      ],
+      "support": 3,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 3,
+      "minimal_counterexample_table": "010/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 4,
+      "minimal_counterexample_table": "110/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 15,
+      "minimal_counterexample_table": "021/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "essential_both"
+      ],
+      "support": 19632,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 41,
+      "minimal_counterexample_table": "211/100/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "full_unary_clone"
+      ],
+      "support": 3774,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 41,
+      "minimal_counterexample_table": "211/100/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 7,
+      "minimal_counterexample_table": "120/000/000",
+      "premises": [
+        "functionally_complete"
+      ],
+      "support": 3774,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "group"
+      ],
+      "support": 3,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 89,
+      "minimal_counterexample_table": "220/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 264,
+      "minimal_counterexample_table": "012/001/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 264,
+      "minimal_counterexample_table": "012/001/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 1313,
+      "minimal_counterexample_table": "221/012/100",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 83,
+      "minimal_counterexample_table": "200/010/000",
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "support": 702,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 3471,
+      "minimal_counterexample_table": "021/202/110",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 3471,
+      "minimal_counterexample_table": "021/202/110",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 3471,
+      "minimal_counterexample_table": "021/202/110",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 3471,
+      "minimal_counterexample_table": "021/202/110",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 3471,
+      "minimal_counterexample_table": "021/202/110",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 1157,
+      "minimal_counterexample_table": "212/021/100",
+      "premises": [
+        "has_short_group"
+      ],
+      "support": 27,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 1064,
+      "minimal_counterexample_table": "201/011/100",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 1313,
+      "minimal_counterexample_table": "221/012/100",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 1313,
+      "minimal_counterexample_table": "221/012/100",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 397,
+      "minimal_counterexample_table": "102/211/000",
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "support": 144,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 3,
+      "minimal_counterexample_table": "010/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "support": 10272,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 3,
+      "minimal_counterexample_table": "010/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 13,
+      "minimal_counterexample_table": "111/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 4,
+      "minimal_counterexample_table": "110/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "support": 18024,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 15897,
+      "minimal_counterexample_table": "012/012/012",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 13206,
+      "minimal_counterexample_table": "010/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "idempotent"
+      ],
+      "support": 729,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "medial"
+      ],
+      "support": 369,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 5681,
+      "minimal_counterexample_table": "201/012/120",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 4017,
+      "minimal_counterexample_table": "012/111/210",
+      "premises": [
+        "monoid"
+      ],
+      "support": 33,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 4173,
+      "minimal_counterexample_table": "021/102/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 4069,
+      "minimal_counterexample_table": "102/021/210",
+      "premises": [
+        "quasigroup"
+      ],
+      "support": 12,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 3,
+      "minimal_counterexample_table": "010/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 13,
+      "minimal_counterexample_table": "111/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 4,
+      "minimal_counterexample_table": "110/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 6,
+      "minimal_counterexample_table": "020/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 1,
+      "minimal_counterexample_table": "100/000/000",
+      "premises": [
+        "rigid"
+      ],
+      "support": 19422,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 351,
+      "minimal_counterexample_table": "000/111/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 81,
+      "minimal_counterexample_table": "000/010/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 15636,
+      "minimal_counterexample_table": "010/011/012",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 0,
+      "minimal_counterexample_table": "000/000/000",
+      "premises": [
+        "semigroup"
+      ],
+      "support": 113,
+      "target": "surjective"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 13203,
+      "minimal_counterexample_table": "000/010/002",
+      "premises": [
+        "semilattice"
+      ],
+      "support": 9,
+      "target": "simple"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 715,
+      "minimal_counterexample_table": "111/222/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 41,
+      "minimal_counterexample_table": "211/100/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 104,
+      "minimal_counterexample_table": "212/010/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 715,
+      "minimal_counterexample_table": "111/222/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "simple"
+      ],
+      "support": 16009,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "associative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "band"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "commutative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "conservative"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "constant"
+    },
+    {
+      "minimal_counterexample_code": 377,
+      "minimal_counterexample_table": "222/111/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "essential_both"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "full_unary_clone"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "functionally_complete"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "group"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "has_short_full_semilattice"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "has_short_group"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "has_short_quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 14,
+      "minimal_counterexample_table": "211/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "has_short_two_state_meet_bridge"
+    },
+    {
+      "minimal_counterexample_code": 15,
+      "minimal_counterexample_table": "021/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "has_two_state_term_retraction"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "idempotent"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "left_projection"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "medial"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "monoid"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "quasigroup"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "right_projection"
+    },
+    {
+      "minimal_counterexample_code": 15,
+      "minimal_counterexample_table": "021/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "rigid"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "semigroup"
+    },
+    {
+      "minimal_counterexample_code": 5,
+      "minimal_counterexample_table": "210/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "semilattice"
+    },
+    {
+      "minimal_counterexample_code": 14,
+      "minimal_counterexample_table": "211/000/000",
+      "premises": [
+        "surjective"
+      ],
+      "support": 18150,
+      "target": "simple"
+    }
+  ],
+  "false_single_premise_count": 484,
+  "feature_vocabulary": [
+    "constant",
+    "left_projection",
+    "right_projection",
+    "commutative",
+    "associative",
+    "idempotent",
+    "conservative",
+    "medial",
+    "surjective",
+    "essential_both",
+    "quasigroup",
+    "semigroup",
+    "monoid",
+    "group",
+    "band",
+    "semilattice",
+    "simple",
+    "rigid",
+    "full_unary_clone",
+    "has_two_state_term_retraction",
+    "functionally_complete",
+    "has_short_two_state_meet_bridge",
+    "has_short_full_semilattice",
+    "has_short_group",
+    "has_short_quasigroup"
+  ],
+  "minimum_support": 2,
+  "semantics": "All implications are exact over all 19,683 binary operations. Two-premise implications are omitted when either premise alone already implies the target."
+}

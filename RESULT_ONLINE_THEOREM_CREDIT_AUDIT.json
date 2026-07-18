@@ -1,0 +1,81 @@
+{
+  "check_count": 11,
+  "checks": [
+    {
+      "detail": 5,
+      "name": "five_online_settlement_cycles",
+      "passed": true
+    },
+    {
+      "detail": 643,
+      "name": "shadow_evaluations_exist",
+      "passed": true
+    },
+    {
+      "detail": [],
+      "name": "counterfactual_only_not_in_live_training",
+      "passed": true
+    },
+    {
+      "detail": [
+        "vested",
+        "probation"
+      ],
+      "name": "one_candidate_vests",
+      "passed": true
+    },
+    {
+      "detail": [
+        "vested",
+        "probation"
+      ],
+      "name": "one_candidate_withheld",
+      "passed": true
+    },
+    {
+      "detail": [
+        "credit_candidate_56aa457b2f2738e43d7c"
+      ],
+      "name": "funded_policy_contains_only_vested",
+      "passed": true
+    },
+    {
+      "detail": {
+        "exact": [
+          "credit_candidate_56aa457b2f2738e43d7c"
+        ],
+        "online": [
+          "credit_candidate_56aa457b2f2738e43d7c"
+        ]
+      },
+      "name": "retrospective_funding_matches_prior_exact_settlement",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "vested_has_no_protected_liability",
+      "passed": true
+    },
+    {
+      "detail": [
+        "vested",
+        "probation"
+      ],
+      "name": "withheld_credit_below_direct_authority",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "balances_finite",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "sealed_test_not_used_for_ledger",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "passed_count": 11,
+  "version": "3.1.0-dev"
+}

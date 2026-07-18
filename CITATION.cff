@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Theory-Preserving Ontogenesis v3.2.3: Runtime-Bound, Fail-Closed Model-Drift Bonds"
+message: "Please cite this software release and the associated papers."
+type: software
+authors:
+  - family-names: Youvan
+    given-names: Douglas C.
+version: 3.2.3
+date-released: 2026-07-17
+license: MIT
+repository-code: "https://github.com/DougYouvan/theory-preserving-ontogenesis-v3.2.3-runtime-bound-fail-closed-model-drift-bond"

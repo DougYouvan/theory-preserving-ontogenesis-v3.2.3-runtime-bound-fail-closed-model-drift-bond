@@ -1,0 +1,16 @@
+{
+  "classifier_feature_count": 2588,
+  "classifier_test_average_precision": 0.8505589200647361,
+  "classifier_test_balanced_accuracy": 0.9136780653629222,
+  "classifier_test_mrr": 0.9929078014184397,
+  "classifier_test_roc_auc": 0.9746365251311481,
+  "classifier_test_rows": 6482,
+  "classifier_training_rows": 26193,
+  "counterexample_class_count": 125,
+  "counterexample_test_exact_top_5": 0.8961359276514114,
+  "counterexample_test_verified_top_5": 0.9512195121951219,
+  "model_family": "dependency-free sparse learned guides",
+  "utility_test_spearman": 0.8368553275219861,
+  "verifier_authority": "absolute within the finite atlas; model scores are advisory",
+  "version": "2.5.0"
+}

@@ -1,0 +1,101 @@
+{
+  "check_count": 16,
+  "checks": [
+    {
+      "detail": 6,
+      "name": "cycle_count",
+      "passed": true
+    },
+    {
+      "detail": [
+        128,
+        256,
+        384,
+        512,
+        640,
+        768
+      ],
+      "name": "monotone_curriculum_growth",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sealed_test": 507,
+        "test_usage": "sealed until all curriculum cycles and validation-memory promotion were complete",
+        "train": 2331,
+        "validation": 492
+      },
+      "name": "sealed_test_nonempty",
+      "passed": true
+    },
+    {
+      "detail": 18,
+      "name": "new_predicates_present",
+      "passed": true
+    },
+    {
+      "detail": 661,
+      "name": "memory_expanded",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "target_model_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "utility_model_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": 0.8608439288984799,
+      "name": "test_auc_above_chance",
+      "passed": true
+    },
+    {
+      "detail": 640,
+      "name": "selection_trace_nonempty",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "exact_cycle_event_accounting",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "global_rules_no_violations",
+      "passed": true
+    },
+    {
+      "detail": 1793,
+      "name": "final_discovery_positive",
+      "passed": true
+    },
+    {
+      "detail": 169,
+      "name": "deep_exact_reexecution",
+      "passed": true
+    },
+    {
+      "detail": 683,
+      "name": "deep_global_rule_revalidation",
+      "passed": true
+    },
+    {
+      "detail": 640,
+      "name": "deep_no_duplicate_selection",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "deep_test_not_selected",
+      "passed": true
+    }
+  ],
+  "deep": true,
+  "passed": true,
+  "passed_count": 16,
+  "version": "2.5.0"
+}

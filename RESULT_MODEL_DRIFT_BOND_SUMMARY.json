@@ -1,0 +1,34 @@
+{
+  "activation_credit": 0.018714973875118522,
+  "activation_fraction": 0.3,
+  "activation_path_identical_to_full_funded": true,
+  "activation_target_model_identical_to_full_funded": true,
+  "audit_passed": true,
+  "authority_saved_fraction_vs_full_safe_cap": 0.7,
+  "broad_clawback_liability": 0.1604014400916216,
+  "broad_legacy_weight_only_max_relative_l2_model_drift": 0.11165939573510572,
+  "broad_lost_quasigroup_events": 2.0,
+  "broad_post_episode_status": "revoked_clawback",
+  "broad_protected_max_parameter_relative_l2_model_drift": 0.11164500523249965,
+  "local_path_breakpoint_lower_subcritical_fraction": 0.2875389099121094,
+  "local_path_breakpoint_upper_funded_fraction": 0.2875396728515625,
+  "narrow_bond_coverage_ratio": 10.142168290058065,
+  "narrow_event_saving": 23.0,
+  "narrow_legacy_weight_only_max_relative_l2_model_drift": 0.057179615926720724,
+  "narrow_nonprotected_event_loss_vector": {
+    "meet_bridge": 4.0,
+    "new_derived_isomorphism_type": 25.0,
+    "new_property_signature": 13.0,
+    "novel_function": 25.0,
+    "two_state_retraction": 2.0,
+    "useful_structure": 25.0
+  },
+  "narrow_post_episode_status": "matured_bonded",
+  "narrow_protected_max_parameter_relative_l2_model_drift": 0.05716855993183479,
+  "narrow_unique_result_type_delta": {
+    "useful": 0.0,
+    "verified": 0.0
+  },
+  "sealed_test_not_used_for_financial_status": true,
+  "version": "3.2.3"
+}

@@ -1,0 +1,94 @@
+{
+  "check_count": 17,
+  "checks": [
+    {
+      "detail": null,
+      "name": "grammar_version",
+      "passed": true
+    },
+    {
+      "detail": 58,
+      "name": "atom_count",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "unique_atom_ids",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "equivalence_partition",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "memory_class_count",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "canonical_atoms_unique",
+      "passed": true
+    },
+    {
+      "detail": 196,
+      "name": "atomic_implications_exact",
+      "passed": true
+    },
+    {
+      "detail": 79,
+      "name": "atomic_transitive_reduction",
+      "passed": true
+    },
+    {
+      "detail": 1204,
+      "name": "minimal_rules_exact",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "minimal_premises",
+      "passed": true
+    },
+    {
+      "detail": 39285,
+      "name": "training_trace_ids_unique",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "training_trace_labels_exact",
+      "passed": true
+    },
+    {
+      "detail": 20546,
+      "name": "counterexample_index_complete",
+      "passed": true
+    },
+    {
+      "detail": 6,
+      "name": "structural_laws",
+      "passed": true
+    },
+    {
+      "detail": 33,
+      "name": "deep_statement_id_sample",
+      "passed": true
+    },
+    {
+      "detail": 187,
+      "name": "deep_trace_sample",
+      "passed": true
+    },
+    {
+      "detail": 3896,
+      "name": "deep_dependency_dag",
+      "passed": true
+    }
+  ],
+  "deep": true,
+  "passed": true,
+  "passed_count": 17,
+  "version": "2.5.0"
+}

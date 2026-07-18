@@ -1,0 +1,129 @@
+{
+  "check_count": 15,
+  "checks": [
+    {
+      "detail": [],
+      "name": "verifier_blind_proposals",
+      "passed": true
+    },
+    {
+      "detail": 768,
+      "name": "selected_only_from_train_split",
+      "passed": true
+    },
+    {
+      "detail": 640,
+      "name": "no_duplicate_active_selection",
+      "passed": true
+    },
+    {
+      "detail": 128,
+      "name": "bootstrap_shared_with_baseline",
+      "passed": true
+    },
+    {
+      "detail": {
+        "active": 768,
+        "baseline": 768
+      },
+      "name": "matched_sample_size",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": [
+          128,
+          256,
+          384,
+          512,
+          640,
+          768
+        ],
+        "expected": [
+          128,
+          256,
+          384,
+          512,
+          640,
+          768
+        ]
+      },
+      "name": "exact_cycle_operation_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": [
+          4281,
+          8205,
+          12597,
+          17140,
+          21793,
+          26667
+        ],
+        "expected": [
+          4281,
+          8205,
+          12597,
+          17140,
+          21793,
+          26667
+        ]
+      },
+      "name": "exact_cycle_event_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "distinct_sets": 1,
+        "policy": "rare_core"
+      },
+      "name": "objective_policy_behavior",
+      "passed": true
+    },
+    {
+      "detail": {
+        "enabled": false,
+        "positive_scores": 0
+      },
+      "name": "utility_policy_behavior",
+      "passed": true
+    },
+    {
+      "detail": {
+        "enabled": true,
+        "positive_bonuses": 106
+      },
+      "name": "theorem_memory_policy_behavior",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "sealed_test_final_only",
+      "passed": true
+    },
+    {
+      "detail": 692,
+      "name": "global_rules_named_fields",
+      "passed": true
+    },
+    {
+      "detail": 670,
+      "name": "globally_certified_zero_violations",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "models_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": 1786,
+      "name": "nontrivial_discovery",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "passed_count": 15,
+  "version": "3.2.1"
+}

@@ -1,0 +1,58 @@
+{
+  "law_count": 6,
+  "laws": [
+    {
+      "law_id": "orbit_stabilizer",
+      "passed": true,
+      "statement": "orbit_size(u) * stabilizer_size(u) = 6",
+      "witness": null
+    },
+    {
+      "law_id": "functional_completeness_certificate",
+      "passed": true,
+      "statement": "functionally_complete iff full_unary_clone and surjective and essential_both",
+      "witness": null
+    },
+    {
+      "law_id": "simplicity_certificate",
+      "passed": true,
+      "statement": "simple iff nontrivial_congruence_count = 0",
+      "witness": null
+    },
+    {
+      "law_id": "unary_growth_monotone",
+      "passed": true,
+      "statement": "unary_clone_growth is nondecreasing and terminates at unary_clone_size",
+      "witness": null
+    },
+    {
+      "law_id": "short_growth_monotone",
+      "passed": true,
+      "statement": "short unary and binary closure growth sequences are nondecreasing",
+      "witness": null
+    },
+    {
+      "law_id": "burnside_orbit_count",
+      "passed": true,
+      "statement": "Burnside fixed-point average equals 3,330 orbits",
+      "witness": {
+        "enumerated_orbit_count": 3330,
+        "fixed_count_sum": 19980,
+        "fixed_operation_counts": {
+          "012": 19683,
+          "021": 81,
+          "102": 81,
+          "120": 27,
+          "201": 27,
+          "210": 81
+        },
+        "group_order": 6,
+        "orbit_count_from_burnside": 3330,
+        "verified": true
+      }
+    }
+  ],
+  "passed": true,
+  "passed_count": 6,
+  "version": "2.5.0"
+}

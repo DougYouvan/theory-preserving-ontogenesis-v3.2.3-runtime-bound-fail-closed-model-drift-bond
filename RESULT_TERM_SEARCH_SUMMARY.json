@@ -1,0 +1,19 @@
+{
+  "event_count": 124276,
+  "model_family": "target-conditioned log-odds term guide plus sparse linear utility guide",
+  "target_count": 9,
+  "target_vocabulary_size": 41747,
+  "test_bridge_top5": 0.684981684981685,
+  "test_event_count": 19175,
+  "test_novelty_auc": 0.9126464135858723,
+  "test_novelty_mrr": 0.9487486784124536,
+  "test_operation_count": 507,
+  "test_retraction_top5": 1.0,
+  "test_utility_ndcg_at_10": 0.8214890377750467,
+  "train_event_count": 86906,
+  "train_operation_count": 2331,
+  "utility_feature_count": 12,
+  "validation_event_count": 18195,
+  "verifier_authority": "absolute within the finite bounded search; learned scores are advisory",
+  "version": "2.5.0"
+}

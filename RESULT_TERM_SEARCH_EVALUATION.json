@@ -1,0 +1,831 @@
+{
+  "candidate_protocol": "all ordered compositions of exact unary and binary closures through height one, evaluated at height two",
+  "census": {
+    "event_count": 124276,
+    "operation_count": 3330,
+    "source_height": 1,
+    "split_census": {
+      "test": {
+        "binary_event_count": 17192,
+        "event_count": 19175,
+        "operation_count": 507,
+        "positive_counts": {
+          "group": 2,
+          "meet_bridge": 2069,
+          "new_derived_isomorphism_type": 13467,
+          "new_property_signature": 7177,
+          "novel_function": 14143,
+          "quasigroup": 10,
+          "semilattice": 46,
+          "two_state_retraction": 797,
+          "useful_structure": 14064
+        },
+        "unary_event_count": 1983
+      },
+      "train": {
+        "binary_event_count": 77885,
+        "event_count": 86906,
+        "operation_count": 2331,
+        "positive_counts": {
+          "group": 10,
+          "meet_bridge": 8108,
+          "new_derived_isomorphism_type": 61607,
+          "new_property_signature": 33068,
+          "novel_function": 64687,
+          "quasigroup": 74,
+          "semilattice": 231,
+          "two_state_retraction": 3403,
+          "useful_structure": 63933
+        },
+        "unary_event_count": 9021
+      },
+      "validation": {
+        "binary_event_count": 16293,
+        "event_count": 18195,
+        "operation_count": 492,
+        "positive_counts": {
+          "group": 2,
+          "meet_bridge": 1631,
+          "new_derived_isomorphism_type": 12704,
+          "new_property_signature": 6885,
+          "novel_function": 13212,
+          "quasigroup": 13,
+          "semilattice": 36,
+          "two_state_retraction": 687,
+          "useful_structure": 13159
+        },
+        "unary_event_count": 1902
+      }
+    },
+    "target_definitions": {
+      "group": "binary candidate is a group operation on the full carrier",
+      "meet_bridge": "binary candidate restricts to a semilattice on the image of a bounded unary retraction",
+      "new_derived_isomorphism_type": "candidate result has a carrier-relabeling orbit type absent from the prior closure",
+      "new_property_signature": "candidate result adds a new exact unary or binary structural signature",
+      "novel_function": "candidate result is absent from the exact prior bounded closure",
+      "quasigroup": "binary candidate is a Latin-square operation",
+      "semilattice": "binary candidate is associative, commutative, and idempotent on the full carrier",
+      "two_state_retraction": "unary candidate is idempotent with a two-element image",
+      "useful_structure": "candidate adds a new isomorphism type or realizes a selected algebraic target"
+    },
+    "target_height": 2,
+    "version": "2.5.0"
+  },
+  "claim_boundary": {
+    "learned": "ranking of bounded term compositions over unseen three-state operation orbits",
+    "not_claimed": "unbounded term discovery, transfer to larger carriers, literature novelty, or autonomous mathematical judgment",
+    "verified": "every candidate result and target label by exhaustive finite evaluation"
+  },
+  "feature_protocol": "base operation and parent-function features only; candidate result and exact labels are excluded",
+  "split_protocol": "SHA-256 split by S_3 orbit representative: 70% train, 15% validation, 15% test; no operation orbit crosses a split",
+  "target_guide": {
+    "test": {
+      "group": {
+        "average_precision": 0.0007223114336948485,
+        "metric_sample_count": 17192,
+        "negative_count": 17190,
+        "positive_count": 2,
+        "positive_prevalence": 0.00011633317822242904,
+        "rank_scaled_brier": 0.30996275040617416,
+        "ranking": {
+          "eligible_group_count": 1,
+          "group_count": 507,
+          "hash_baseline_mean_evaluations_to_first": 7.0,
+          "hit_rate_at_1": 0.0,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 0.0,
+          "hit_rate_at_5": 0.0,
+          "lexicographic_mean_evaluations_to_first": 12.0,
+          "mean_evaluations_to_first": 6.0,
+          "mean_reciprocal_rank": 0.16666666666666666
+        },
+        "roc_auc": 0.8738219895287959,
+        "row_count": 17192
+      },
+      "meet_bridge": {
+        "average_precision": 0.450132407257091,
+        "metric_sample_count": 17192,
+        "negative_count": 15123,
+        "positive_count": 2069,
+        "positive_prevalence": 0.12034667287110284,
+        "rank_scaled_brier": 0.3429814352510562,
+        "ranking": {
+          "eligible_group_count": 273,
+          "group_count": 507,
+          "hash_baseline_mean_evaluations_to_first": 6.930402930402931,
+          "hit_rate_at_1": 0.5018315018315018,
+          "hit_rate_at_10": 0.8315018315018315,
+          "hit_rate_at_3": 0.63003663003663,
+          "hit_rate_at_5": 0.684981684981685,
+          "lexicographic_mean_evaluations_to_first": 7.413919413919414,
+          "mean_evaluations_to_first": 5.08058608058608,
+          "mean_reciprocal_rank": 0.5858755978704312
+        },
+        "roc_auc": 0.8003122102960653,
+        "row_count": 17192
+      },
+      "new_derived_isomorphism_type": {
+        "average_precision": 0.9516471411442842,
+        "metric_sample_count": 19175,
+        "negative_count": 5708,
+        "positive_count": 13467,
+        "positive_prevalence": 0.7023207301173403,
+        "rank_scaled_brier": 0.13355780057872793,
+        "ranking": {
+          "eligible_group_count": 855,
+          "group_count": 1014,
+          "hash_baseline_mean_evaluations_to_first": 1.6093567251461989,
+          "hit_rate_at_1": 0.9403508771929825,
+          "hit_rate_at_10": 0.9953216374269006,
+          "hit_rate_at_3": 0.9766081871345029,
+          "hit_rate_at_5": 0.991812865497076,
+          "lexicographic_mean_evaluations_to_first": 1.7099415204678363,
+          "mean_evaluations_to_first": 1.2011695906432749,
+          "mean_reciprocal_rank": 0.960290774287724
+        },
+        "roc_auc": 0.9071112552165591,
+        "row_count": 19175
+      },
+      "new_property_signature": {
+        "average_precision": 0.708730347537439,
+        "metric_sample_count": 19175,
+        "negative_count": 11998,
+        "positive_count": 7177,
+        "positive_prevalence": 0.37428943937418513,
+        "rank_scaled_brier": 0.25710199866800454,
+        "ranking": {
+          "eligible_group_count": 851,
+          "group_count": 1014,
+          "hash_baseline_mean_evaluations_to_first": 2.5628672150411282,
+          "hit_rate_at_1": 0.881316098707403,
+          "hit_rate_at_10": 0.9659224441833137,
+          "hit_rate_at_3": 0.9377203290246768,
+          "hit_rate_at_5": 0.9482961222091657,
+          "lexicographic_mean_evaluations_to_first": 2.109283196239718,
+          "mean_evaluations_to_first": 1.6792009400705052,
+          "mean_reciprocal_rank": 0.9116118239334693
+        },
+        "roc_auc": 0.7975161052224045,
+        "row_count": 19175
+      },
+      "novel_function": {
+        "average_precision": 0.9621630379185436,
+        "metric_sample_count": 19175,
+        "negative_count": 5032,
+        "positive_count": 14143,
+        "positive_prevalence": 0.7375749674054759,
+        "rank_scaled_brier": 0.11496223553196389,
+        "ranking": {
+          "eligible_group_count": 922,
+          "group_count": 1014,
+          "hash_baseline_mean_evaluations_to_first": 1.53470715835141,
+          "hit_rate_at_1": 0.9197396963123644,
+          "hit_rate_at_10": 0.9945770065075922,
+          "hit_rate_at_3": 0.972885032537961,
+          "hit_rate_at_5": 0.9902386117136659,
+          "lexicographic_mean_evaluations_to_first": 1.6670281995661604,
+          "mean_evaluations_to_first": 1.227765726681128,
+          "mean_reciprocal_rank": 0.9487486784124536
+        },
+        "roc_auc": 0.9126464135858723,
+        "row_count": 19175
+      },
+      "quasigroup": {
+        "average_precision": 0.0038736218500037673,
+        "metric_sample_count": 17192,
+        "negative_count": 17182,
+        "positive_count": 10,
+        "positive_prevalence": 0.0005816658911121452,
+        "rank_scaled_brier": 0.25881345354084023,
+        "ranking": {
+          "eligible_group_count": 5,
+          "group_count": 507,
+          "hash_baseline_mean_evaluations_to_first": 9.2,
+          "hit_rate_at_1": 0.0,
+          "hit_rate_at_10": 0.2,
+          "hit_rate_at_3": 0.0,
+          "hit_rate_at_5": 0.2,
+          "lexicographic_mean_evaluations_to_first": 12.0,
+          "mean_evaluations_to_first": 12.4,
+          "mean_reciprocal_rank": 0.09714932126696832
+        },
+        "roc_auc": 0.8634152019555349,
+        "row_count": 17192
+      },
+      "semilattice": {
+        "average_precision": 0.03133407511775068,
+        "metric_sample_count": 17192,
+        "negative_count": 17146,
+        "positive_count": 46,
+        "positive_prevalence": 0.002675663099115868,
+        "rank_scaled_brier": 0.3172878515068454,
+        "ranking": {
+          "eligible_group_count": 22,
+          "group_count": 507,
+          "hash_baseline_mean_evaluations_to_first": 8.409090909090908,
+          "hit_rate_at_1": 0.4090909090909091,
+          "hit_rate_at_10": 0.7727272727272727,
+          "hit_rate_at_3": 0.45454545454545453,
+          "hit_rate_at_5": 0.5,
+          "lexicographic_mean_evaluations_to_first": 11.181818181818182,
+          "mean_evaluations_to_first": 6.181818181818182,
+          "mean_reciprocal_rank": 0.4911091433818706
+        },
+        "roc_auc": 0.8574214292597082,
+        "row_count": 17192
+      },
+      "two_state_retraction": {
+        "average_precision": 0.7791508642930814,
+        "metric_sample_count": 1983,
+        "negative_count": 1186,
+        "positive_count": 797,
+        "positive_prevalence": 0.40191628845184063,
+        "rank_scaled_brier": 0.1723355941246578,
+        "ranking": {
+          "eligible_group_count": 405,
+          "group_count": 507,
+          "hash_baseline_mean_evaluations_to_first": 1.9259259259259258,
+          "hit_rate_at_1": 0.8444444444444444,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 1.0,
+          "hit_rate_at_5": 1.0,
+          "lexicographic_mean_evaluations_to_first": 1.5135802469135802,
+          "mean_evaluations_to_first": 1.1555555555555554,
+          "mean_reciprocal_rank": 0.9222222222222223
+        },
+        "roc_auc": 0.8037931027186689,
+        "row_count": 1983
+      },
+      "useful_structure": {
+        "average_precision": 0.9564210690178792,
+        "metric_sample_count": 19175,
+        "negative_count": 5111,
+        "positive_count": 14064,
+        "positive_prevalence": 0.7334550195567144,
+        "rank_scaled_brier": 0.12178976373894522,
+        "ranking": {
+          "eligible_group_count": 977,
+          "group_count": 1014,
+          "hash_baseline_mean_evaluations_to_first": 1.5445240532241555,
+          "hit_rate_at_1": 0.9518935516888434,
+          "hit_rate_at_10": 0.9959058341862845,
+          "hit_rate_at_3": 0.9805527123848515,
+          "hit_rate_at_5": 0.9928352098259979,
+          "lexicographic_mean_evaluations_to_first": 1.6059365404298873,
+          "mean_evaluations_to_first": 1.164790174002047,
+          "mean_reciprocal_rank": 0.9681266357493501
+        },
+        "roc_auc": 0.9017770581264306,
+        "row_count": 19175
+      }
+    },
+    "train": {
+      "group": {
+        "average_precision": 0.0030472525885720594,
+        "metric_sample_count": 19360,
+        "negative_count": 77875,
+        "positive_count": 10,
+        "positive_prevalence": 0.0001283944276818386,
+        "rank_scaled_brier": 0.2757937306497038,
+        "ranking": {
+          "eligible_group_count": 5,
+          "group_count": 2331,
+          "hash_baseline_mean_evaluations_to_first": 12.8,
+          "hit_rate_at_1": 0.6,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 0.6,
+          "hit_rate_at_5": 0.6,
+          "lexicographic_mean_evaluations_to_first": 16.0,
+          "mean_evaluations_to_first": 3.8,
+          "mean_reciprocal_rank": 0.6507936507936508
+        },
+        "roc_auc": 0.9695603884698832,
+        "row_count": 77885
+      },
+      "meet_bridge": {
+        "average_precision": 0.744634478363585,
+        "metric_sample_count": 19351,
+        "negative_count": 69777,
+        "positive_count": 8108,
+        "positive_prevalence": 0.10410220196443475,
+        "rank_scaled_brier": 0.26807812651393176,
+        "ranking": {
+          "eligible_group_count": 1185,
+          "group_count": 2331,
+          "hash_baseline_mean_evaluations_to_first": 7.209282700421941,
+          "hit_rate_at_1": 0.6902953586497891,
+          "hit_rate_at_10": 0.9620253164556962,
+          "hit_rate_at_3": 0.7139240506329114,
+          "hit_rate_at_5": 0.920675105485232,
+          "lexicographic_mean_evaluations_to_first": 7.877637130801688,
+          "mean_evaluations_to_first": 2.889451476793249,
+          "mean_reciprocal_rank": 0.7477679930342076
+        },
+        "roc_auc": 0.9015353485143427,
+        "row_count": 77885
+      },
+      "new_derived_isomorphism_type": {
+        "average_precision": 0.9741252110189824,
+        "metric_sample_count": 17471,
+        "negative_count": 25299,
+        "positive_count": 61607,
+        "positive_prevalence": 0.7088923664649162,
+        "rank_scaled_brier": 0.12499369086514586,
+        "ranking": {
+          "eligible_group_count": 3944,
+          "group_count": 4662,
+          "hash_baseline_mean_evaluations_to_first": 1.5157200811359026,
+          "hit_rate_at_1": 0.9601926977687627,
+          "hit_rate_at_10": 0.9959432048681541,
+          "hit_rate_at_3": 0.9878296146044625,
+          "hit_rate_at_5": 0.9941683569979716,
+          "lexicographic_mean_evaluations_to_first": 1.718813387423935,
+          "mean_evaluations_to_first": 1.1260141987829615,
+          "mean_reciprocal_rank": 0.973833473439353
+        },
+        "roc_auc": 0.9423229912173319,
+        "row_count": 86906
+      },
+      "new_property_signature": {
+        "average_precision": 0.8290154091087207,
+        "metric_sample_count": 17329,
+        "negative_count": 53838,
+        "positive_count": 33068,
+        "positive_prevalence": 0.3805030722849976,
+        "rank_scaled_brier": 0.2286351135686155,
+        "ranking": {
+          "eligible_group_count": 3922,
+          "group_count": 4662,
+          "hash_baseline_mean_evaluations_to_first": 2.4655787863335035,
+          "hit_rate_at_1": 0.9237633860275369,
+          "hit_rate_at_10": 0.98419173890872,
+          "hit_rate_at_3": 0.9469658337582866,
+          "hit_rate_at_5": 0.9627740948495666,
+          "lexicographic_mean_evaluations_to_first": 2.265170831208567,
+          "mean_evaluations_to_first": 1.4479857215706273,
+          "mean_reciprocal_rank": 0.9415444412560178
+        },
+        "roc_auc": 0.8761655375241388,
+        "row_count": 86906
+      },
+      "novel_function": {
+        "average_precision": 0.9787717746166155,
+        "metric_sample_count": 17402,
+        "negative_count": 22219,
+        "positive_count": 64687,
+        "positive_prevalence": 0.7443329574482774,
+        "rank_scaled_brier": 0.1073214965390237,
+        "ranking": {
+          "eligible_group_count": 4245,
+          "group_count": 4662,
+          "hash_baseline_mean_evaluations_to_first": 1.4848056537102474,
+          "hit_rate_at_1": 0.9420494699646643,
+          "hit_rate_at_10": 0.9955241460541814,
+          "hit_rate_at_3": 0.9891637220259129,
+          "hit_rate_at_5": 0.9938751472320377,
+          "lexicographic_mean_evaluations_to_first": 1.6567726737338044,
+          "mean_evaluations_to_first": 1.1387514723203769,
+          "mean_reciprocal_rank": 0.9656381442898092
+        },
+        "roc_auc": 0.9455834145544154,
+        "row_count": 86906
+      },
+      "quasigroup": {
+        "average_precision": 0.26030028307213293,
+        "metric_sample_count": 19463,
+        "negative_count": 77811,
+        "positive_count": 74,
+        "positive_prevalence": 0.0009501187648456057,
+        "rank_scaled_brier": 0.20538015132342255,
+        "ranking": {
+          "eligible_group_count": 23,
+          "group_count": 2331,
+          "hash_baseline_mean_evaluations_to_first": 10.478260869565217,
+          "hit_rate_at_1": 0.6521739130434783,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 0.782608695652174,
+          "hit_rate_at_5": 0.9130434782608695,
+          "lexicographic_mean_evaluations_to_first": 9.521739130434783,
+          "mean_evaluations_to_first": 2.4782608695652173,
+          "mean_reciprocal_rank": 0.7314009661835748
+        },
+        "roc_auc": 0.9066570610130534,
+        "row_count": 77885
+      },
+      "semilattice": {
+        "average_precision": 0.21097069575683589,
+        "metric_sample_count": 19713,
+        "negative_count": 77654,
+        "positive_count": 231,
+        "positive_prevalence": 0.0029659112794504718,
+        "rank_scaled_brier": 0.23334661346263286,
+        "ranking": {
+          "eligible_group_count": 85,
+          "group_count": 2331,
+          "hash_baseline_mean_evaluations_to_first": 8.670588235294117,
+          "hit_rate_at_1": 0.5411764705882353,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 0.788235294117647,
+          "hit_rate_at_5": 0.9529411764705882,
+          "lexicographic_mean_evaluations_to_first": 10.6,
+          "mean_evaluations_to_first": 2.4352941176470586,
+          "mean_reciprocal_rank": 0.6631932773109249
+        },
+        "roc_auc": 0.9679721626249013,
+        "row_count": 77885
+      },
+      "two_state_retraction": {
+        "average_precision": 0.7663889951865416,
+        "metric_sample_count": 9021,
+        "negative_count": 5618,
+        "positive_count": 3403,
+        "positive_prevalence": 0.37723090566456047,
+        "rank_scaled_brier": 0.17777157865529872,
+        "ranking": {
+          "eligible_group_count": 1774,
+          "group_count": 2331,
+          "hash_baseline_mean_evaluations_to_first": 1.899098083427283,
+          "hit_rate_at_1": 0.8607666290868095,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 1.0,
+          "hit_rate_at_5": 1.0,
+          "lexicographic_mean_evaluations_to_first": 1.5873731679819616,
+          "mean_evaluations_to_first": 1.1392333709131905,
+          "mean_reciprocal_rank": 0.9303833145434047
+        },
+        "roc_auc": 0.8106825883010896,
+        "row_count": 9021
+      },
+      "useful_structure": {
+        "average_precision": 0.9766034300066797,
+        "metric_sample_count": 17109,
+        "negative_count": 22973,
+        "positive_count": 63933,
+        "positive_prevalence": 0.7356569166685845,
+        "rank_scaled_brier": 0.11060459177412345,
+        "ranking": {
+          "eligible_group_count": 4452,
+          "group_count": 4662,
+          "hash_baseline_mean_evaluations_to_first": 1.4703504043126685,
+          "hit_rate_at_1": 0.9649595687331537,
+          "hit_rate_at_10": 0.9959568733153639,
+          "hit_rate_at_3": 0.9892183288409704,
+          "hit_rate_at_5": 0.9941599281221922,
+          "lexicographic_mean_evaluations_to_first": 1.6271338724168913,
+          "mean_evaluations_to_first": 1.1159029649595686,
+          "mean_reciprocal_rank": 0.9768743782716338
+        },
+        "roc_auc": 0.9411972425454708,
+        "row_count": 86906
+      }
+    },
+    "validation": {
+      "group": {
+        "average_precision": 0.00011354461056040801,
+        "metric_sample_count": 16293,
+        "negative_count": 16291,
+        "positive_count": 2,
+        "positive_prevalence": 0.00012275210212974897,
+        "rank_scaled_brier": 0.31023033930019983,
+        "ranking": {
+          "eligible_group_count": 1,
+          "group_count": 492,
+          "hash_baseline_mean_evaluations_to_first": 9.0,
+          "hit_rate_at_1": 0.0,
+          "hit_rate_at_10": 0.0,
+          "hit_rate_at_3": 0.0,
+          "hit_rate_at_5": 0.0,
+          "lexicographic_mean_evaluations_to_first": 20.0,
+          "mean_evaluations_to_first": 20.0,
+          "mean_reciprocal_rank": 0.05
+        },
+        "roc_auc": 0.18918421214167333,
+        "row_count": 16293
+      },
+      "meet_bridge": {
+        "average_precision": 0.41686065383753507,
+        "metric_sample_count": 16293,
+        "negative_count": 14662,
+        "positive_count": 1631,
+        "positive_prevalence": 0.10010433928681028,
+        "rank_scaled_brier": 0.28500957500134666,
+        "ranking": {
+          "eligible_group_count": 254,
+          "group_count": 492,
+          "hash_baseline_mean_evaluations_to_first": 7.275590551181103,
+          "hit_rate_at_1": 0.39763779527559057,
+          "hit_rate_at_10": 0.8070866141732284,
+          "hit_rate_at_3": 0.531496062992126,
+          "hit_rate_at_5": 0.610236220472441,
+          "lexicographic_mean_evaluations_to_first": 7.7362204724409445,
+          "mean_evaluations_to_first": 5.9763779527559056,
+          "mean_reciprocal_rank": 0.4955233302406359
+        },
+        "roc_auc": 0.8106476900584526,
+        "row_count": 16293
+      },
+      "new_derived_isomorphism_type": {
+        "average_precision": 0.9481902741493805,
+        "metric_sample_count": 18195,
+        "negative_count": 5491,
+        "positive_count": 12704,
+        "positive_prevalence": 0.698213794998626,
+        "rank_scaled_brier": 0.1351435896687655,
+        "ranking": {
+          "eligible_group_count": 822,
+          "group_count": 984,
+          "hash_baseline_mean_evaluations_to_first": 1.5450121654501217,
+          "hit_rate_at_1": 0.9209245742092458,
+          "hit_rate_at_10": 0.9927007299270073,
+          "hit_rate_at_3": 0.9635036496350365,
+          "hit_rate_at_5": 0.9805352798053528,
+          "lexicographic_mean_evaluations_to_first": 1.7652068126520681,
+          "mean_evaluations_to_first": 1.316301703163017,
+          "mean_reciprocal_rank": 0.9442818388932609
+        },
+        "roc_auc": 0.9026923192267448,
+        "row_count": 18195
+      },
+      "new_property_signature": {
+        "average_precision": 0.7041221427846661,
+        "metric_sample_count": 18195,
+        "negative_count": 11310,
+        "positive_count": 6885,
+        "positive_prevalence": 0.37840065952184665,
+        "rank_scaled_brier": 0.2560491110357835,
+        "ranking": {
+          "eligible_group_count": 817,
+          "group_count": 984,
+          "hash_baseline_mean_evaluations_to_first": 2.386780905752754,
+          "hit_rate_at_1": 0.8592411260709915,
+          "hit_rate_at_10": 0.9608323133414932,
+          "hit_rate_at_3": 0.9290085679314566,
+          "hit_rate_at_5": 0.9436964504283966,
+          "lexicographic_mean_evaluations_to_first": 2.2239902080783356,
+          "mean_evaluations_to_first": 1.813953488372093,
+          "mean_reciprocal_rank": 0.8934706645434288
+        },
+        "roc_auc": 0.7930343389279607,
+        "row_count": 18195
+      },
+      "novel_function": {
+        "average_precision": 0.9592225783939111,
+        "metric_sample_count": 18195,
+        "negative_count": 4983,
+        "positive_count": 13212,
+        "positive_prevalence": 0.7261335531739489,
+        "rank_scaled_brier": 0.12215894226769382,
+        "ranking": {
+          "eligible_group_count": 874,
+          "group_count": 984,
+          "hash_baseline_mean_evaluations_to_first": 1.5297482837528604,
+          "hit_rate_at_1": 0.9004576659038902,
+          "hit_rate_at_10": 0.9931350114416476,
+          "hit_rate_at_3": 0.9576659038901602,
+          "hit_rate_at_5": 0.9816933638443935,
+          "lexicographic_mean_evaluations_to_first": 1.7276887871853548,
+          "mean_evaluations_to_first": 1.3237986270022883,
+          "mean_reciprocal_rank": 0.9344962742795565
+        },
+        "roc_auc": 0.9107357081895581,
+        "row_count": 18195
+      },
+      "quasigroup": {
+        "average_precision": 0.02106076527612386,
+        "metric_sample_count": 16293,
+        "negative_count": 16280,
+        "positive_count": 13,
+        "positive_prevalence": 0.0007978886638433684,
+        "rank_scaled_brier": 0.26101542332587335,
+        "ranking": {
+          "eligible_group_count": 1,
+          "group_count": 492,
+          "hash_baseline_mean_evaluations_to_first": 1.0,
+          "hit_rate_at_1": 0.0,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 0.0,
+          "hit_rate_at_5": 1.0,
+          "lexicographic_mean_evaluations_to_first": 3.0,
+          "mean_evaluations_to_first": 5.0,
+          "mean_reciprocal_rank": 0.2
+        },
+        "roc_auc": 0.7891513891513892,
+        "row_count": 16293
+      },
+      "semilattice": {
+        "average_precision": 0.007444459766753828,
+        "metric_sample_count": 16293,
+        "negative_count": 16257,
+        "positive_count": 36,
+        "positive_prevalence": 0.0022095378383354815,
+        "rank_scaled_brier": 0.2686727514035592,
+        "ranking": {
+          "eligible_group_count": 16,
+          "group_count": 492,
+          "hash_baseline_mean_evaluations_to_first": 10.875,
+          "hit_rate_at_1": 0.0625,
+          "hit_rate_at_10": 0.625,
+          "hit_rate_at_3": 0.125,
+          "hit_rate_at_5": 0.25,
+          "lexicographic_mean_evaluations_to_first": 10.75,
+          "mean_evaluations_to_first": 9.125,
+          "mean_reciprocal_rank": 0.19031818875568876
+        },
+        "roc_auc": 0.8372632643715869,
+        "row_count": 16293
+      },
+      "two_state_retraction": {
+        "average_precision": 0.7484909262337985,
+        "metric_sample_count": 1902,
+        "negative_count": 1215,
+        "positive_count": 687,
+        "positive_prevalence": 0.361198738170347,
+        "rank_scaled_brier": 0.17661594562345706,
+        "ranking": {
+          "eligible_group_count": 374,
+          "group_count": 492,
+          "hash_baseline_mean_evaluations_to_first": 1.9866310160427807,
+          "hit_rate_at_1": 0.7941176470588235,
+          "hit_rate_at_10": 1.0,
+          "hit_rate_at_3": 1.0,
+          "hit_rate_at_5": 1.0,
+          "lexicographic_mean_evaluations_to_first": 1.6363636363636365,
+          "mean_evaluations_to_first": 1.2058823529411764,
+          "mean_reciprocal_rank": 0.8970588235294118
+        },
+        "roc_auc": 0.8030771350357312,
+        "row_count": 1902
+      },
+      "useful_structure": {
+        "average_precision": 0.9522565543729282,
+        "metric_sample_count": 18195,
+        "negative_count": 5036,
+        "positive_count": 13159,
+        "positive_prevalence": 0.7232206650178621,
+        "rank_scaled_brier": 0.12445041675203802,
+        "ranking": {
+          "eligible_group_count": 926,
+          "group_count": 984,
+          "hash_baseline_mean_evaluations_to_first": 1.5053995680345573,
+          "hit_rate_at_1": 0.9352051835853131,
+          "hit_rate_at_10": 0.9935205183585313,
+          "hit_rate_at_3": 0.968682505399568,
+          "hit_rate_at_5": 0.9827213822894169,
+          "lexicographic_mean_evaluations_to_first": 1.6673866090712743,
+          "mean_evaluations_to_first": 1.2688984881209504,
+          "mean_reciprocal_rank": 0.9541033170305186
+        },
+        "roc_auc": 0.8979244417019407,
+        "row_count": 18195
+      }
+    }
+  },
+  "utility_guide": {
+    "evaluation_policy": "held-out test split only; training history is reported separately",
+    "test": {
+      "hash_baseline_mean_ndcg_at_10": 0.679733783133549,
+      "hash_baseline_mean_top1_exact_utility": 0.34409601634320736,
+      "lexicographic_mean_ndcg_at_10": 0.7358486316116359,
+      "lexicographic_mean_top1_exact_utility": 0.31452502553626144,
+      "mae": 0.14066820241853753,
+      "mean_ndcg_at_10": 0.8214890377750467,
+      "mean_top1_exact_utility": 0.5191930541368743,
+      "metric_sample_count": 19175,
+      "ranked_group_count": 979,
+      "rmse": 0.21007328800866473,
+      "row_count": 19175,
+      "spearman_rank_correlation": 0.48011596145297875
+    },
+    "training": {
+      "algorithm": "deterministic AdaGrad linear aggregation of learned target probabilities",
+      "epochs": 20,
+      "history": [
+        {
+          "epoch": 1,
+          "feature_count": 12,
+          "mae": 0.12921793956962715,
+          "rmse": 0.18772933956796697
+        },
+        {
+          "epoch": 2,
+          "feature_count": 12,
+          "mae": 0.12732523328203013,
+          "rmse": 0.18683176169721183
+        },
+        {
+          "epoch": 3,
+          "feature_count": 12,
+          "mae": 0.12722295697838631,
+          "rmse": 0.18698000866230813
+        },
+        {
+          "epoch": 4,
+          "feature_count": 12,
+          "mae": 0.12703449074256934,
+          "rmse": 0.18687095850085575
+        },
+        {
+          "epoch": 5,
+          "feature_count": 12,
+          "mae": 0.1269664456149366,
+          "rmse": 0.18687785333940835
+        },
+        {
+          "epoch": 6,
+          "feature_count": 12,
+          "mae": 0.12703939341304005,
+          "rmse": 0.18681002891487977
+        },
+        {
+          "epoch": 7,
+          "feature_count": 12,
+          "mae": 0.12688658361813746,
+          "rmse": 0.1868234459799038
+        },
+        {
+          "epoch": 8,
+          "feature_count": 12,
+          "mae": 0.12687185312714175,
+          "rmse": 0.186772413747523
+        },
+        {
+          "epoch": 9,
+          "feature_count": 12,
+          "mae": 0.1268951669506959,
+          "rmse": 0.18683286014148007
+        },
+        {
+          "epoch": 10,
+          "feature_count": 12,
+          "mae": 0.12673922205866642,
+          "rmse": 0.1867269204263219
+        },
+        {
+          "epoch": 11,
+          "feature_count": 12,
+          "mae": 0.12676736703972616,
+          "rmse": 0.18662079696845338
+        },
+        {
+          "epoch": 12,
+          "feature_count": 12,
+          "mae": 0.12673656260419064,
+          "rmse": 0.18670417668718595
+        },
+        {
+          "epoch": 13,
+          "feature_count": 12,
+          "mae": 0.1267593424804122,
+          "rmse": 0.18667082867710874
+        },
+        {
+          "epoch": 14,
+          "feature_count": 12,
+          "mae": 0.12678779006530475,
+          "rmse": 0.18680502249632197
+        },
+        {
+          "epoch": 15,
+          "feature_count": 12,
+          "mae": 0.12674749561861942,
+          "rmse": 0.1866568671170269
+        },
+        {
+          "epoch": 16,
+          "feature_count": 12,
+          "mae": 0.126753988169488,
+          "rmse": 0.18677549725691797
+        },
+        {
+          "epoch": 17,
+          "feature_count": 12,
+          "mae": 0.12678716391604752,
+          "rmse": 0.1867072021776037
+        },
+        {
+          "epoch": 18,
+          "feature_count": 12,
+          "mae": 0.1266360546889975,
+          "rmse": 0.18667614234112723
+        },
+        {
+          "epoch": 19,
+          "feature_count": 12,
+          "mae": 0.12671500888648812,
+          "rmse": 0.18678469913897636
+        },
+        {
+          "epoch": 20,
+          "feature_count": 12,
+          "mae": 0.12679051705679908,
+          "rmse": 0.18668715332776173
+        }
+      ],
+      "l2": 1e-05,
+      "learning_rate": 0.18,
+      "seed": 240
+    },
+    "utility_definition": "0.15 novelty + 0.20 new isomorphism type + 0.10 new property signature + selected structural rewards, capped at 1"
+  },
+  "version": "2.5.0"
+}

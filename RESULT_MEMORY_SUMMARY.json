@@ -1,0 +1,29 @@
+{
+  "all_structural_laws_passed": true,
+  "atomic_cover_count": 79,
+  "atomic_implication_count": 196,
+  "claim_boundary": {
+    "computed": "typed finite statement semantics, extensional atom compression, exact implication poset, all minimal conjunction rules through width three, exact width-one/two training traces, and indexed counterexamples",
+    "not_claimed": "a learned model, autonomous theorem selection, novelty against the literature, or validity beyond the three-element operation universe"
+  },
+  "collapsed_alias_count": 15,
+  "counterexample_operation_count": 141,
+  "extensional_atom_count": 43,
+  "hard_negative_count": 500,
+  "minimal_rule_count": 1204,
+  "minimal_rule_width_distribution": {
+    "1": 172,
+    "2": 576,
+    "3": 456
+  },
+  "operation_count": 19683,
+  "orbit_count": 3330,
+  "structural_law_count": 6,
+  "training_trace_count": 39285,
+  "training_trace_label_distribution": {
+    "counterexample": 34937,
+    "theorem": 4348
+  },
+  "typed_atom_count": 58,
+  "version": "2.5.0"
+}

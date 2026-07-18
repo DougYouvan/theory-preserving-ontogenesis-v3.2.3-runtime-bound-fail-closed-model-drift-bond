@@ -1,0 +1,109 @@
+{
+  "active_minus_baseline_mean_roc_auc": 0.006544210989750554,
+  "active_test_mean_roc_auc": 0.8608439288984799,
+  "authority": "all labels and globally certified laws are exact within the bounded three-state height-two universe",
+  "bootstrap_operation_count": 128,
+  "closed_loop": "objective generation -> learned ranking -> exact evaluation -> memory expansion -> retraining",
+  "cycle_count": 5,
+  "final_active_event_count": 26182,
+  "final_active_operation_count": 768,
+  "final_discoveries": {
+    "event_count": 26182,
+    "operation_count": 768,
+    "target_positive_events": {
+      "group": 8,
+      "meet_bridge": 2542,
+      "new_derived_isomorphism_type": 17313,
+      "new_property_signature": 10346,
+      "novel_function": 18134,
+      "quasigroup": 58,
+      "semilattice": 145,
+      "two_state_retraction": 973,
+      "useful_structure": 18178
+    },
+    "target_positive_operations": {
+      "group": 4,
+      "meet_bridge": 304,
+      "new_derived_isomorphism_type": 741,
+      "new_property_signature": 733,
+      "novel_function": 743,
+      "quasigroup": 15,
+      "semilattice": 47,
+      "two_state_retraction": 489,
+      "useful_structure": 751
+    },
+    "unique_useful_result_types": 1793,
+    "unique_verified_result_types": 2275
+  },
+  "globally_certified_new_rules": 661,
+  "globally_rejected_provisional_rules": 22,
+  "orbit_budget_per_cycle": 128,
+  "rare_target_enrichment": {
+    "group": {
+      "active_positive_events": 8,
+      "active_positive_operations": 4,
+      "baseline_positive_events": 8,
+      "baseline_positive_operations": 4,
+      "event_enrichment_ratio": 1.0
+    },
+    "meet_bridge": {
+      "active_positive_events": 2542,
+      "active_positive_operations": 304,
+      "baseline_positive_events": 2764,
+      "baseline_positive_operations": 397,
+      "event_enrichment_ratio": 0.9196816208393632
+    },
+    "quasigroup": {
+      "active_positive_events": 58,
+      "active_positive_operations": 15,
+      "baseline_positive_events": 25,
+      "baseline_positive_operations": 7,
+      "event_enrichment_ratio": 2.32
+    },
+    "semilattice": {
+      "active_positive_events": 145,
+      "active_positive_operations": 47,
+      "baseline_positive_events": 67,
+      "baseline_positive_operations": 26,
+      "event_enrichment_ratio": 2.1641791044776117
+    },
+    "two_state_retraction": {
+      "active_positive_events": 973,
+      "active_positive_operations": 489,
+      "baseline_positive_events": 1119,
+      "baseline_positive_operations": 582,
+      "event_enrichment_ratio": 0.8695263628239499
+    }
+  },
+  "static_baseline_discoveries": {
+    "event_count": 28522,
+    "operation_count": 768,
+    "target_positive_events": {
+      "group": 8,
+      "meet_bridge": 2764,
+      "new_derived_isomorphism_type": 20144,
+      "new_property_signature": 11140,
+      "novel_function": 21187,
+      "quasigroup": 25,
+      "semilattice": 67,
+      "two_state_retraction": 1119,
+      "useful_structure": 20923
+    },
+    "target_positive_operations": {
+      "group": 4,
+      "meet_bridge": 397,
+      "new_derived_isomorphism_type": 757,
+      "new_property_signature": 752,
+      "novel_function": 759,
+      "quasigroup": 7,
+      "semilattice": 26,
+      "two_state_retraction": 582,
+      "useful_structure": 764
+    },
+    "unique_useful_result_types": 1959,
+    "unique_verified_result_types": 2499
+  },
+  "static_baseline_test_mean_roc_auc": 0.8542997179087294,
+  "validation_promoted_memory_rules": 683,
+  "version": "2.5.0"
+}

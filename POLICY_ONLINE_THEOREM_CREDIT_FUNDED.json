@@ -1,0 +1,41 @@
+{
+  "market": {
+    "allocation": "proportional bids under a hard total-credit cap",
+    "market_pool": "market_protected_semilattice_transfer",
+    "pool_cap": 0.062383246250395076,
+    "protected_direct_bonus_floor": 0.06931471805599453
+  },
+  "protected_objectives": [
+    "group",
+    "quasigroup",
+    "semilattice"
+  ],
+  "protocol": "online shadow-settled theorem credit funded for the next episode",
+  "transfer_rules": [
+    {
+      "candidate_id": "credit_candidate_56aa457b2f2738e43d7c",
+      "claim_boundary": "validation-only transfer bid from globally certified source gate",
+      "market_cap": 0.062383246250395076,
+      "market_pool": "market_protected_semilattice_transfer",
+      "objective_bonuses": {
+        "semilattice": 0.16259138736982282
+      },
+      "online_ledger_balance": 0.23,
+      "online_vested_fraction": 1.0,
+      "policy_id": "transfer_credit_1_56aa457b2f2738e43d7c",
+      "premises": [
+        "idempotent",
+        "short_binary_closure_size_ge_12"
+      ],
+      "source_rule_ids": [
+        "curr_1278cfda095533778d77",
+        "curr_53fba004a87a02d3a399",
+        "curr_7add840688016c82c045"
+      ],
+      "validation_positive_operations": 2,
+      "validation_posterior_lift": 9.337121212121213,
+      "validation_support": 7
+    }
+  ],
+  "version": "3.1.0-dev"
+}
